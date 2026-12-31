@@ -1,3 +1,8 @@
+---
+chapter: "03.1"
+part: prompts
+---
+
 # frontend-workflow 调用模板
 
 > `frontend-workflow` 全套 13 个子技能的标准化快捷调用模板，覆盖从需求澄清到复盘的完整研发闭环。

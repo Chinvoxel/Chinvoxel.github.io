@@ -1,3 +1,8 @@
+---
+chapter: "03.5"
+part: prompts
+---
+
 # UI 专项排查与去噪提示词
 
 > 补充 `frontend-workflow ui-review` 的专项细粒度模板：覆盖「清理 AI 冗余提示文案」「筛选项级联逻辑诊断」以及去塑料后台味的实战策略。

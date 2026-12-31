@@ -1,3 +1,8 @@
+---
+chapter: "01.1"
+part: dev
+---
+
 # 编码规范与术语
 
 > 长期遵守的前端工程编码规范、模块化拆分原则与关键 UI 术语速查（非一次性提示词）。研发各环节快捷指令见 [frontend-workflow调用模板.md](/prompts/workflow/frontend-workflow) 与 [高频短指令与审查汇编.md](/prompts/workflow/quick-commands)。

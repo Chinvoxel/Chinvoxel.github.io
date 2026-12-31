@@ -12,12 +12,15 @@ importers:
 
   .:
     dependencies:
-      tippy.js:
-        specifier: ^6.3.7
-        version: 6.3.7
-      vue3-calendar-heatmap:
-        specifier: ^2.0.5
-        version: 2.0.5(tippy.js@6.3.7)(vue@3.5.48)
+      '@fontsource-variable/source-serif-4':
+        specifier: ^6.0.3
+        version: 6.0.3
+      '@fontsource/departure-mono':
+        specifier: ^6.0.2
+        version: 6.0.2
+      '@fontsource/noto-serif-sc':
+        specifier: ^6.0.1
+        version: 6.0.1
     devDependencies:
       vitepress:
         specifier: ^1.6.3
@@ -297,6 +300,15 @@ packages:
     cpu: [x64]
     os: [win32]
 
+  '@fontsource-variable/source-serif-4@6.0.3':
+    resolution: {integrity: sha512-ZJvC+UPnoOwyH/4BUJwPMUK6n1/Ergkt/BrpLYbJnHw0pk7OAnKciGgje2mQ8jzyIvndylLT9szGLMS8XO+y9Q==}
+
+  '@fontsource/departure-mono@6.0.2':
+    resolution: {integrity: sha512-815FFru1TFpqlEgc2G3PDKzmhZL0pS23G4xTLN2YC7awPBfxGiscovgeU56P1hXTC04i7FVLwGHQKq71Nkyk8w==}
+
+  '@fontsource/noto-serif-sc@6.0.1':
+    resolution: {integrity: sha512-2KFXOPnI6fZhP4bJmp7zOerN4Drdl1vVD4NCIDjeVtVikgvQL7KPSzLaR/kYfREgMQj0bLthJxGqU6eX7QyTjQ==}
+
   '@iconify-json/simple-icons@1.2.108':
     resolution: {integrity: sha512-aZDRhPQgRxPI+8DdTVjWl50D6Ui0utcbqgRpppZT7HH5L8qo3YnGMhAA8T7GIPhRPDQx+zfu+fkFeWvq+VtJtw==}
 
@@ -305,9 +317,6 @@ packages:
 
   '@jridgewell/sourcemap-codec@1.6.0':
     resolution: {integrity: sha512-T7jf+5zgsZHwNJ4lvQ7/aezbyk0nNX+zJVWpmHA7VYsEx7a7qr5Rg5IbtJFqkgze5Y2sruq1RUY8Q837Od7iFw==}
-
-  '@popperjs/core@2.11.8':
-    resolution: {integrity: sha512-P1st0aksCrn9sGZhp8GMYwBnQsbvAWsZAX44oXNNvLHGqAOcoVxmjZiohstwQ7SqKnbR47akdNi+uleWD8+g6A==}
 
   '@rollup/rollup-android-arm-eabi@4.71.1':
     resolution: {integrity: sha512-fjrqCsxCK3mDnavo+hryrEbNpQFq2OzxPdYRPbJMnZ6462VKyv2Y+z8fWh/CZq+ET/vFmluDCRn8qkxt3ZpPUQ==}
@@ -784,9 +793,6 @@ packages:
     resolution: {integrity: sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g==}
     engines: {node: '>=12.0.0'}
 
-  tippy.js@6.3.7:
-    resolution: {integrity: sha512-E1d3oP2emgJ9dRQZdf3Kkn0qJgI6ZLpyS5z6ZkY1DF3kaQaBsGZsndEpHwx+eC+tYM41HaSNvNtLx8tU57FzTQ==}
-
   trim-lines@3.0.1:
     resolution: {integrity: sha512-kRj8B+YHZCc9kQYdWfJB2/oUl9rA99qbowYYBtr4ui4mZyAQ2JpvVBd/6U2YloATfqBhBTSMhTpgBHtU0Mf3Rg==}
 
@@ -862,13 +868,6 @@ packages:
         optional: true
       postcss:
         optional: true
-
-  vue3-calendar-heatmap@2.0.5:
-    resolution: {integrity: sha512-qvveNQlTS5Aw7AvRLs0zOyu3uP5iGJlXJAnkrkG2ElDdyQ8H1TJhQ8rL702CROjAg16ezIveUY10nCO7lqZ25w==}
-    engines: {node: '>=16'}
-    peerDependencies:
-      tippy.js: ^6.3.7
-      vue: ^3.2.29
 
   vue@3.5.48:
     resolution: {integrity: sha512-gKZNTRN5XnjUZsCxzP8FmJPh2CjeyQhigwnmCFugna0DrXhPFm6MQJvq2VBaE5sFcargITTOkpExdhUXzn6SOQ==}
@@ -1111,6 +1110,12 @@ snapshots:
   '@esbuild/win32-x64@0.25.12':
     optional: true
 
+  '@fontsource-variable/source-serif-4@6.0.3': {}
+
+  '@fontsource/departure-mono@6.0.2': {}
+
+  '@fontsource/noto-serif-sc@6.0.1': {}
+
   '@iconify-json/simple-icons@1.2.108':
     dependencies:
       '@iconify/types': 2.0.0
@@ -1118,8 +1123,6 @@ snapshots:
   '@iconify/types@2.0.0': {}
 
   '@jridgewell/sourcemap-codec@1.6.0': {}
-
-  '@popperjs/core@2.11.8': {}
 
   '@rollup/rollup-android-arm-eabi@4.71.1':
     optional: true
@@ -1615,10 +1618,6 @@ snapshots:
       fdir: 6.5.0(picomatch@4.0.7)
       picomatch: 4.0.7
 
-  tippy.js@6.3.7:
-    dependencies:
-      '@popperjs/core': 2.11.8
-
   trim-lines@3.0.1: {}
 
   unist-util-is@6.0.2:
@@ -1717,11 +1716,6 @@ snapshots:
       - typescript
       - universal-cookie
       - yaml
-
-  vue3-calendar-heatmap@2.0.5(tippy.js@6.3.7)(vue@3.5.48):
-    dependencies:
-      tippy.js: 6.3.7
-      vue: 3.5.48
 
   vue@3.5.48:
     dependencies:

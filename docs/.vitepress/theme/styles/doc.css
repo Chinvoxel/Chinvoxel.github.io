@@ -1,0 +1,421 @@
+/*
+ * 正文排版（Markdown 渲染结果）：h2/h3 计数编号、等宽列表编号、编号插图、1px 全框批注、Shiki 双主题
+ */
+.doc {
+  counter-reset: h2 note;
+  color: var(--body);
+  font-size: 16.5px;
+  line-height: 1.9;
+}
+
+/* ---------- 标题：CSS 计数器统一编号（1 / 2.1），悬挂缩进保证换行对齐 ---------- */
+.doc h2,
+.doc h3 {
+  position: relative;
+  color: var(--ink);
+  padding-left: 44px;
+  text-indent: -44px;
+  scroll-margin-top: calc(var(--rh) + 32px);
+}
+
+.doc h2 {
+  counter-increment: h2;
+  counter-reset: h3;
+  font: 700 28px/1.3 var(--f-display);
+  letter-spacing: -0.015em;
+  margin: 60px 0 16px;
+}
+
+.doc h3 {
+  counter-increment: h3;
+  font: 600 19px/1.45 var(--f-display);
+  margin: 34px 0 10px;
+}
+
+.doc h2::before,
+.doc h3::before {
+  display: inline-block;
+  width: 44px;
+  text-indent: 0;
+  font: 400 12px/1 var(--f-mono);
+  letter-spacing: 0.04em;
+  color: var(--blue);
+}
+
+.doc h2::before {
+  content: counter(h2);
+}
+
+.doc h3::before {
+  content: counter(h2) '.' counter(h3);
+}
+
+.doc > div > h2:first-child {
+  margin-top: 0;
+}
+
+.doc h4 {
+  font: 600 16.5px/1.6 var(--f-display);
+  color: var(--ink);
+  margin: 26px 0 8px;
+}
+
+.doc .header-anchor {
+  margin-left: 10px;
+  font: 400 12px/1 var(--f-mono);
+  color: var(--ink-3);
+  opacity: 0;
+  transition: opacity 0.18s, color 0.18s;
+}
+
+.doc .header-anchor::before {
+  content: '§';
+}
+
+.doc :is(h2, h3, h4):hover .header-anchor,
+.doc .header-anchor:focus-visible {
+  opacity: 1;
+}
+
+.doc .header-anchor:hover {
+  color: var(--blue);
+}
+
+/* ---------- 段落与行内 ---------- */
+.doc p {
+  margin: 12px 0;
+  text-wrap: pretty;
+}
+
+.doc strong {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.doc a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-underline-offset: 4px;
+  transition: color 0.18s, text-decoration-color 0.18s;
+}
+
+.doc a:hover {
+  color: var(--blue);
+  text-decoration-color: currentcolor;
+}
+
+.doc a.header-anchor {
+  text-decoration: none;
+}
+
+.doc :not(pre) > code {
+  font-family: var(--f-code);
+  font-size: 0.86em;
+  background: var(--paper-2);
+  border: 1px solid var(--rule-2);
+  padding: 1px 5px;
+  white-space: nowrap;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.doc kbd {
+  white-space: nowrap;
+}
+
+.doc hr {
+  border: 0;
+  border-top: 1px solid var(--rule);
+  margin: 40px 0;
+}
+
+.doc img {
+  height: auto;
+  margin: 24px 0;
+  border: 1px solid var(--rule);
+}
+
+/* ---------- 列表：有序列表等宽 01 编号，无序列表短横 ---------- */
+.doc ol,
+.doc ul {
+  list-style: none;
+  margin: 14px 0;
+}
+
+.doc ol {
+  counter-reset: li;
+}
+
+.doc li {
+  position: relative;
+  padding: 4px 0 4px 34px;
+  line-height: 1.85;
+}
+
+.doc ol > li {
+  counter-increment: li;
+}
+
+.doc ol > li::before {
+  content: counter(li, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 4px;
+  font: 400 11px/2.9 var(--f-mono);
+  color: var(--ink-3);
+}
+
+.doc ul > li::before {
+  content: '–';
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  color: var(--ink-3);
+}
+
+.doc li > p {
+  margin: 0;
+}
+
+.doc li > :is(ol, ul) {
+  margin: 4px 0;
+}
+
+/* ---------- 批注：引用块 = 1px 全框 Note ①，无侧条 ---------- */
+.doc blockquote {
+  counter-increment: note;
+  position: relative;
+  margin: 28px 0;
+  border: 1px solid var(--ink);
+  padding: 14px 20px 14px 104px;
+  font-size: 15px;
+}
+
+.doc blockquote::before {
+  content: 'Note ' counter(note, circled-decimal);
+  position: absolute;
+  left: 20px;
+  top: 20px;
+  font: 400 11px/1.4 var(--f-mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--blue);
+}
+
+.doc blockquote p {
+  margin: 0;
+}
+
+.doc blockquote p + p {
+  margin-top: 8px;
+}
+
+.doc .custom-block {
+  margin: 28px 0;
+  border: 1px solid var(--ink);
+  padding: 14px 20px;
+  font-size: 15px;
+}
+
+.doc .custom-block-title {
+  font: 400 11px/1.4 var(--f-mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin: 0 0 6px;
+}
+
+/* ---------- 表格 ---------- */
+.doc table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 24px 0;
+  font-size: 14px;
+  line-height: 1.7;
+  border-top: 1px solid var(--ink);
+}
+
+.doc th,
+.doc td {
+  padding: 9px 16px 9px 0;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--rule);
+}
+
+.doc th {
+  font-weight: 600;
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+  white-space: nowrap;
+}
+
+/* ---------- 编号插图（markdown/figure.ts 输出） ---------- */
+.doc .fig {
+  margin: 26px 0 30px;
+  border: 1px solid var(--ink);
+}
+
+.doc .fig-bar {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 16px;
+  align-items: center;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--ink);
+}
+
+.doc .fig-no {
+  color: var(--blue);
+}
+
+.doc .fig-title {
+  color: var(--ink-2);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.doc .fig-copy {
+  font-family: var(--f-mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  transition: color 0.15s;
+}
+
+.doc .fig-copy:hover {
+  color: var(--blue);
+}
+
+.doc .fig-cap {
+  padding: 9px 12px;
+  border-top: 1px solid var(--rule);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-2);
+}
+
+/* VitePress 自带的复制按钮与语言角标由标题栏替代 */
+.doc .fig .copy,
+.doc .fig .lang {
+  display: none;
+}
+
+.doc .fig pre {
+  margin: 0;
+  padding: 14px 14px 14px 0;
+  overflow-x: auto;
+  background: transparent !important;
+  font: 400 13.5px/1.75 var(--f-code);
+  tab-size: 2;
+}
+
+.doc .fig code {
+  display: block;
+  width: fit-content;
+  min-width: 100%;
+  counter-reset: ln;
+  font: inherit;
+}
+
+.doc .fig .line {
+  counter-increment: ln;
+}
+
+.doc .fig .line::before {
+  content: counter(ln);
+  display: inline-block;
+  width: 44px;
+  padding-right: 16px;
+  text-align: right;
+  text-indent: 0;
+  font-size: 11px;
+  color: var(--ink-3);
+  user-select: none;
+}
+
+.doc .fig .line.highlighted {
+  background: var(--blue-soft);
+}
+
+/* 文本类插图（提示词模板等）自动换行，续行与首行文字对齐 */
+.doc .fig:is([data-lang='text'], [data-lang='txt'], [data-lang='markdown'], [data-lang='md']) pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.doc .fig:is([data-lang='text'], [data-lang='txt'], [data-lang='markdown'], [data-lang='md']) code {
+  width: auto;
+}
+
+.doc .fig:is([data-lang='text'], [data-lang='txt'], [data-lang='markdown'], [data-lang='md']) .line {
+  display: inline-block;
+  width: 100%;
+  padding-left: 44px;
+  text-indent: -44px;
+}
+
+/* Shiki 自定义双主题：manual-light / manual-dark（纸墨 + 制图蓝），跟随 html.dark */
+.doc .shiki,
+.doc .shiki span {
+  color: var(--shiki-light);
+  font-style: var(--shiki-light-font-style);
+  font-weight: var(--shiki-light-font-weight);
+}
+
+.dark .doc .shiki,
+.dark .doc .shiki span {
+  color: var(--shiki-dark);
+  font-style: var(--shiki-dark-font-style);
+  font-weight: var(--shiki-dark-font-weight);
+}
+
+@media (max-width: 767px) {
+  .doc :not(pre) > code {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .doc h2 {
+    font-size: 24px;
+    margin: 44px 0 14px;
+  }
+
+  .doc h3 {
+    font-size: 18px;
+    margin: 28px 0 8px;
+  }
+
+  .doc p,
+  .doc ol > li,
+  .doc ul > li {
+    font-size: 16px;
+    line-height: 1.85;
+  }
+
+  .doc blockquote {
+    grid-template-columns: 1fr;
+    gap: 6px;
+    padding: 14px 16px;
+  }
+
+  .doc blockquote::before {
+    grid-column: 1;
+    padding-top: 0;
+  }
+
+  .doc blockquote > * {
+    grid-column: 1;
+  }
+
+  .doc table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}

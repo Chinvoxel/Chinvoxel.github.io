@@ -1,3 +1,8 @@
+---
+chapter: "02.3"
+part: ai
+---
+
 # Agent 框架与参考资料
 
 > 主流 AI Agent 框架调研、Python 后端选型考量、参考布局网站与界面截图。

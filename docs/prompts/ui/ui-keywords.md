@@ -1,3 +1,8 @@
+---
+chapter: "03.6"
+part: prompts
+---
+
 # UI 优化关键词库
 
 > 可直接复制追加进 AI 提示词的 UI 排错关键词与组合句，优先覆盖「视觉对齐」「色值撞色与重复」等高频痛点。完整 B 端 UI 审查与重构模板见 [UI专项排查与去噪提示词.md](/prompts/ui/ui-audit-denoise) 或调用 `frontend-workflow ui-review`。

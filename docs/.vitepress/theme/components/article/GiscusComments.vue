@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
-import { useData, useRoute } from 'vitepress'
+import { useData } from 'vitepress'
 
+/** Giscus 配置保持不变（pathname 映射），保证已有评论不丢 */
 const GISCUS_CONFIG = {
   repo: 'Chinvoxel/comment',
   repoId: 'R_kgDOH9hZSg',
@@ -16,15 +17,14 @@ const GISCUS_CONFIG = {
   loading: 'lazy',
 } as const
 
-const { frontmatter, isDark, page } = useData()
-const route = useRoute()
+const GISCUS_ORIGIN = 'https://giscus.app'
+
+const { frontmatter, isDark } = useData()
 const containerRef = ref<HTMLElement | null>(null)
 
-const shouldRender = computed(() => {
-  return frontmatter.value.layout !== 'page' && frontmatter.value.comments !== false && !page.value.isNotFound
-})
-
-const giscusTheme = computed(() => (isDark.value ? 'dark_dimmed' : 'light'))
+const shouldRender = computed(() => frontmatter.value.comments !== false)
+/** 无边框浅色 / 透明深色，外框由本组件的墨线负责 */
+const giscusTheme = computed(() => (isDark.value ? 'transparent_dark' : 'noborder_light'))
 
 function mountGiscus(): void {
   const el = containerRef.value
@@ -32,7 +32,7 @@ function mountGiscus(): void {
 
   el.innerHTML = ''
   const script = document.createElement('script')
-  script.src = 'https://giscus.app/client.js'
+  script.src = `${GISCUS_ORIGIN}/client.js`
   script.async = true
   script.crossOrigin = 'anonymous'
   script.setAttribute('data-repo', GISCUS_CONFIG.repo)
@@ -50,29 +50,16 @@ function mountGiscus(): void {
   el.appendChild(script)
 }
 
+/** 深浅切换时通知 iframe 换主题，不重新加载评论 */
 function syncGiscusTheme(): void {
   const iframe = containerRef.value?.querySelector<HTMLIFrameElement>('iframe.giscus-frame')
-  if (!iframe?.contentWindow) return
-  iframe.contentWindow.postMessage(
-    { giscus: { setConfig: { theme: giscusTheme.value } } },
-    'https://giscus.app',
-  )
+  iframe?.contentWindow?.postMessage({ giscus: { setConfig: { theme: giscusTheme.value } } }, GISCUS_ORIGIN)
 }
 
-watch(
-  () => route.path,
-  () => {
-    if (typeof window !== 'undefined') mountGiscus()
-  },
-)
+watch(giscusTheme, syncGiscusTheme)
 
-watch(isDark, () => {
-  syncGiscusTheme()
-})
-
-onMounted(() => {
-  mountGiscus()
-})
+// 父组件以 page.relativePath 作 key，换文章即重建本组件并重新挂载
+onMounted(mountGiscus)
 
 onUnmounted(() => {
   if (containerRef.value) containerRef.value.innerHTML = ''
@@ -80,19 +67,35 @@ onUnmounted(() => {
 </script>
 
 <template>
-  <section v-if="shouldRender" class="giscus-wrapper" aria-label="文章评论区">
-    <div ref="containerRef" class="giscus-mount" />
+  <section v-if="shouldRender" class="cm" aria-label="文章评论区">
+    <header class="cm-head mono">
+      <span>Comments</span>
+      <span>评论 · Giscus</span>
+    </header>
+    <div ref="containerRef" class="cm-mount" />
   </section>
 </template>
 
 <style scoped>
-.giscus-wrapper {
-  margin-top: 3rem;
-  padding-top: 2rem;
-  border-top: 1px solid var(--vp-c-divider);
+.cm {
+  margin-top: 64px;
+  border-top: 1px solid var(--ink);
 }
 
-.giscus-mount {
-  min-height: 120px;
+.cm-head {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+  color: var(--ink-3);
+}
+
+.cm-head span:first-child {
+  color: var(--blue);
+}
+
+.cm-mount {
+  min-height: 160px;
+  padding-top: 24px;
 }
 </style>

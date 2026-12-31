@@ -1,3 +1,8 @@
+---
+chapter: "01.4"
+part: dev
+---
+
 # Python 速查
 
 > Python 日常语法速查：异常抛出与 f-string 格式化。

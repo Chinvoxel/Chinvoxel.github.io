@@ -1,3 +1,8 @@
+---
+chapter: "02.4"
+part: ai
+---
+
 # 大模型 HTTP API 调用示例（Python）
 
 > 通过标准 HTTP POST 请求调用兼容 OpenAI 格式的大模型接口（以 DeepSeek 为例）。请通过环境变量 `DEEPSEEK_API_KEY` 注入您自己的 API Key。

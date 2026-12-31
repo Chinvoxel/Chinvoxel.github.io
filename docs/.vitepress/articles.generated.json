@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:54:53.819Z",
+  "generatedAt": "2026-12-31T09:36:03.045Z",
   "totalArticles": 19,
   "featured": [
     {
@@ -8,7 +8,65 @@
       "sectionId": "ai",
       "sectionTitle": "AI 与 Agent 工程",
       "summary": "前端工程师向 AI Agent 工程开发转型的核心能力地图、分阶段补齐周期…",
-      "readMinutes": 3
+      "readMinutes": 3,
+      "chapter": "02.2",
+      "headings": [
+        {
+          "level": 2,
+          "text": "周期评估与核心结论",
+          "slug": "周期评估与核心结论"
+        },
+        {
+          "level": 2,
+          "text": "分阶段技能地图",
+          "slug": "分阶段技能地图"
+        },
+        {
+          "level": 3,
+          "text": "第一阶段：后端与 LLM 工程底座（必学）",
+          "slug": "第一阶段-后端与-llm-工程底座-必学"
+        },
+        {
+          "level": 3,
+          "text": "第二阶段：Agent 进阶能力",
+          "slug": "第二阶段-agent-进阶能力"
+        },
+        {
+          "level": 2,
+          "text": "16 周可执行学习节奏",
+          "slug": "_16-周可执行学习节奏"
+        },
+        {
+          "level": 2,
+          "text": "Agent 核心知识架构与前端差异化优势",
+          "slug": "agent-核心知识架构与前端差异化优势"
+        },
+        {
+          "level": 3,
+          "text": "Agent 基础范式与框架选型",
+          "slug": "agent-基础范式与框架选型"
+        },
+        {
+          "level": 3,
+          "text": "非前端核心补齐点",
+          "slug": "非前端核心补齐点"
+        },
+        {
+          "level": 3,
+          "text": "前端背景的差异化核心优势：Agent 产品化能力",
+          "slug": "前端背景的差异化核心优势-agent-产品化能力"
+        },
+        {
+          "level": 3,
+          "text": "推荐进阶顺序",
+          "slug": "推荐进阶顺序"
+        },
+        {
+          "level": 2,
+          "text": "常见转型避坑清单",
+          "slug": "常见转型避坑清单"
+        }
+      ]
     },
     {
       "title": "SaleSmartly 风格后台管理端设计提示词",
@@ -16,7 +74,20 @@
       "sectionId": "prompts",
       "sectionTitle": "提示词工程体系",
       "summary": "适用场景：从零设计或重构现代 B2B SaaS 工作台（三层悬浮呼吸壳 +…",
-      "readMinutes": 4
+      "readMinutes": 4,
+      "chapter": "03.4",
+      "headings": [
+        {
+          "level": 2,
+          "text": "完整设计系统提示词",
+          "slug": "完整设计系统提示词"
+        },
+        {
+          "level": 2,
+          "text": "两个让复刻效果翻倍的实战小贴士",
+          "slug": "两个让复刻效果翻倍的实战小贴士"
+        }
+      ]
     },
     {
       "title": "网页 UI/UX 设计术语全景",
@@ -24,7 +95,50 @@
       "sectionId": "prompts",
       "sectionTitle": "提示词工程体系",
       "summary": "覆盖滚动视差、微交互动效、布局空间美学、视觉风格流派、信息架构、感知性能与…",
-      "readMinutes": 9
+      "readMinutes": 9,
+      "chapter": "03.7",
+      "headings": [
+        {
+          "level": 2,
+          "text": "3 套常用场景术语组合",
+          "slug": "_3-套常用场景术语组合"
+        },
+        {
+          "level": 2,
+          "text": "滚动与视差交互",
+          "slug": "滚动与视差交互"
+        },
+        {
+          "level": 2,
+          "text": "微交互与动效体验",
+          "slug": "微交互与动效体验"
+        },
+        {
+          "level": 2,
+          "text": "布局结构与空间体系",
+          "slug": "布局结构与空间体系"
+        },
+        {
+          "level": 2,
+          "text": "视觉风格与材质流派",
+          "slug": "视觉风格与材质流派"
+        },
+        {
+          "level": 2,
+          "text": "导航、信息架构与核心组件",
+          "slug": "导航、信息架构与核心组件"
+        },
+        {
+          "level": 2,
+          "text": "加载状态、感知性能与容错体验",
+          "slug": "加载状态、感知性能与容错体验"
+        },
+        {
+          "level": 2,
+          "text": "UX 底层法则与交互心理学",
+          "slug": "ux-底层法则与交互心理学"
+        }
+      ]
     },
     {
       "title": "使用 Chrome Override 拦截修改线上接口数据",
@@ -32,7 +146,60 @@
       "sectionId": "dev",
       "sectionTitle": "研发与排障",
       "summary": "前端紧急线上排障指南：无需搭建本地环境，利用 Chrome DevTools…",
-      "readMinutes": 2
+      "readMinutes": 2,
+      "chapter": "01.3",
+      "headings": [
+        {
+          "level": 2,
+          "text": "适用场景",
+          "slug": "适用场景"
+        },
+        {
+          "level": 2,
+          "text": "操作步骤",
+          "slug": "操作步骤"
+        },
+        {
+          "level": 3,
+          "text": "抓取目标接口",
+          "slug": "抓取目标接口"
+        },
+        {
+          "level": 3,
+          "text": "开启「替换内容」（Override）",
+          "slug": "开启「替换内容」-override"
+        },
+        {
+          "level": 3,
+          "text": "授权本地存储目录（首次使用）",
+          "slug": "授权本地存储目录-首次使用"
+        },
+        {
+          "level": 3,
+          "text": "修改响应数据并保存",
+          "slug": "修改响应数据并保存"
+        },
+        {
+          "level": 3,
+          "text": "刷新页面验证",
+          "slug": "刷新页面验证"
+        },
+        {
+          "level": 2,
+          "text": "JSON 语法避坑指南",
+          "slug": "json-语法避坑指南"
+        },
+        {
+          "level": 3,
+          "text": "高频踩坑：尾随逗号（Trailing Comma）",
+          "slug": "高频踩坑-尾随逗号-trailing-comma"
+        },
+        {
+          "level": 2,
+          "text": "进阶替代方案",
+          "slug": "进阶替代方案"
+        }
+      ]
     },
     {
       "title": "出海小游戏品类与美术风格调研",
@@ -40,18 +207,60 @@
       "sectionId": "indie",
       "sectionTitle": "独立开发与方法论",
       "summary": "纯 IAA 个人独立小游戏品类选型、广告留存模型、技术栈与高辨识度美术风格库",
-      "readMinutes": 3
+      "readMinutes": 3,
+      "chapter": "04.1",
+      "headings": [
+        {
+          "level": 2,
+          "text": "目前（2025—2026）最火热的小游戏品类",
+          "slug": "目前-2025—2026-最火热的小游戏品类"
+        },
+        {
+          "level": 3,
+          "text": "广告埋点铁律（保留存）",
+          "slug": "广告埋点铁律-保留存"
+        },
+        {
+          "level": 3,
+          "text": "免费冷启动杠杆",
+          "slug": "免费冷启动杠杆"
+        },
+        {
+          "level": 3,
+          "text": "纯 IAA 变现三层解压公式",
+          "slug": "纯-iaa-变现三层解压公式"
+        },
+        {
+          "level": 2,
+          "text": "技术栈选型",
+          "slug": "技术栈选型"
+        },
+        {
+          "level": 2,
+          "text": "美术风格库",
+          "slug": "美术风格库"
+        },
+        {
+          "level": 3,
+          "text": "「超粗黑线极简蠢萌糖果平涂风」（Chunky Black-Ink Candy Toybox）",
+          "slug": "「超粗黑线极简蠢萌糖果平涂风」-chunky-black-ink-candy-toybox"
+        },
+        {
+          "level": 3,
+          "text": "《Draft Showdown》角色拟人化参考描述",
+          "slug": "《draft-showdown》角色拟人化参考描述"
+        }
+      ]
     }
   ],
   "sections": [
     {
       "id": "dev",
       "index": "01",
-      "icon": "terminal",
+      "en": "Engineering",
       "title": "研发与排障",
       "link": "/dev/",
       "description": "现代前端编码规范、日常终端与正则速查、线上故障定位实操与 Python 笔记。",
-      "columns": 1,
       "articles": [
         {
           "title": "编码规范与术语",
@@ -59,7 +268,40 @@
           "sectionId": "dev",
           "sectionTitle": "研发与排障",
           "summary": "长期遵守的前端工程编码规范、模块化拆分原则与关键 UI 术语速查（非一次性提…",
-          "readMinutes": 3
+          "readMinutes": 3,
+          "chapter": "01.1",
+          "headings": [
+            {
+              "level": 2,
+              "text": "核心设计原则",
+              "slug": "核心设计原则"
+            },
+            {
+              "level": 2,
+              "text": "前端实现与模块化约束",
+              "slug": "前端实现与模块化约束"
+            },
+            {
+              "level": 2,
+              "text": "API 与枚举规范",
+              "slug": "api-与枚举规范"
+            },
+            {
+              "level": 3,
+              "text": "API 协议纯洁性",
+              "slug": "api-协议纯洁性"
+            },
+            {
+              "level": 3,
+              "text": "枚举与常量规范",
+              "slug": "枚举与常量规范"
+            },
+            {
+              "level": 2,
+              "text": "高频 UI 与布局专业术语",
+              "slug": "高频-ui-与布局专业术语"
+            }
+          ]
         },
         {
           "title": "常用命令与速查",
@@ -67,7 +309,70 @@
           "sectionId": "dev",
           "sectionTitle": "研发与排障",
           "summary": "日常查阅用的终端命令、正则片段与常用工具速查，非提示词。",
-          "readMinutes": 2
+          "readMinutes": 2,
+          "chapter": "01.2",
+          "headings": [
+            {
+              "level": 2,
+              "text": "网络与出口 IP",
+              "slug": "网络与出口-ip"
+            },
+            {
+              "level": 3,
+              "text": "浏览器 Network 过滤",
+              "slug": "浏览器-network-过滤"
+            },
+            {
+              "level": 3,
+              "text": "查看真实出口 IP 与地区",
+              "slug": "查看真实出口-ip-与地区"
+            },
+            {
+              "level": 2,
+              "text": "构建与产物检查",
+              "slug": "构建与产物检查"
+            },
+            {
+              "level": 3,
+              "text": "查看打包 dist 大小",
+              "slug": "查看打包-dist-大小"
+            },
+            {
+              "level": 2,
+              "text": "常用正则片段",
+              "slug": "常用正则片段"
+            },
+            {
+              "level": 3,
+              "text": "匹配 about- 前缀图片文件名",
+              "slug": "匹配-about-前缀图片文件名"
+            },
+            {
+              "level": 2,
+              "text": "Gemini CLI / Figma MCP",
+              "slug": "gemini-cli-figma-mcp"
+            },
+            {
+              "level": 2,
+              "text": "音视频与图片处理",
+              "slug": "音视频与图片处理"
+            },
+            {
+              "level": 3,
+              "text": "视频探测与压缩",
+              "slug": "视频探测与压缩"
+            },
+            {
+              "level": 3,
+              "text": "图片压缩",
+              "slug": "图片压缩"
+            },
+            {
+              "level": 2,
+              "text": "Vue 3 生态备忘",
+              "slug": "vue-3-生态备忘"
+            }
+          ]
         },
         {
           "title": "使用 Chrome Override 拦截修改线上接口数据",
@@ -75,7 +380,60 @@
           "sectionId": "dev",
           "sectionTitle": "研发与排障",
           "summary": "前端紧急线上排障指南：无需搭建本地环境，利用 Chrome DevTools…",
-          "readMinutes": 2
+          "readMinutes": 2,
+          "chapter": "01.3",
+          "headings": [
+            {
+              "level": 2,
+              "text": "适用场景",
+              "slug": "适用场景"
+            },
+            {
+              "level": 2,
+              "text": "操作步骤",
+              "slug": "操作步骤"
+            },
+            {
+              "level": 3,
+              "text": "抓取目标接口",
+              "slug": "抓取目标接口"
+            },
+            {
+              "level": 3,
+              "text": "开启「替换内容」（Override）",
+              "slug": "开启「替换内容」-override"
+            },
+            {
+              "level": 3,
+              "text": "授权本地存储目录（首次使用）",
+              "slug": "授权本地存储目录-首次使用"
+            },
+            {
+              "level": 3,
+              "text": "修改响应数据并保存",
+              "slug": "修改响应数据并保存"
+            },
+            {
+              "level": 3,
+              "text": "刷新页面验证",
+              "slug": "刷新页面验证"
+            },
+            {
+              "level": 2,
+              "text": "JSON 语法避坑指南",
+              "slug": "json-语法避坑指南"
+            },
+            {
+              "level": 3,
+              "text": "高频踩坑：尾随逗号（Trailing Comma）",
+              "slug": "高频踩坑-尾随逗号-trailing-comma"
+            },
+            {
+              "level": 2,
+              "text": "进阶替代方案",
+              "slug": "进阶替代方案"
+            }
+          ]
         },
         {
           "title": "Python 速查",
@@ -83,18 +441,35 @@
           "sectionId": "dev",
           "sectionTitle": "研发与排障",
           "summary": "Python 日常语法速查：异常抛出与 f-string 格式化。",
-          "readMinutes": 2
+          "readMinutes": 2,
+          "chapter": "01.4",
+          "headings": [
+            {
+              "level": 2,
+              "text": "异常抛出（raise）",
+              "slug": "异常抛出-raise"
+            },
+            {
+              "level": 2,
+              "text": "字符串格式化（f-string）",
+              "slug": "字符串格式化-f-string"
+            },
+            {
+              "level": 3,
+              "text": "模板字符串基础写法",
+              "slug": "模板字符串基础写法"
+            }
+          ]
         }
       ]
     },
     {
       "id": "ai",
       "index": "02",
-      "icon": "workflow",
+      "en": "Agents",
       "title": "AI 与 Agent 工程",
       "link": "/ai/",
       "description": "从前端工程迈向 AI Agent 开发的技能手册、框架对比与大模型原生调用实践。",
-      "columns": 1,
       "articles": [
         {
           "title": "Impeccable UI 设计技能指南",
@@ -102,7 +477,45 @@
           "sectionId": "ai",
           "sectionTitle": "AI 与 Agent 工程",
           "summary": "AI 辅助 UI/UX 设计技能包 Impeccable 官方入门教程 速查…",
-          "readMinutes": 2
+          "readMinutes": 2,
+          "chapter": "02.1",
+          "headings": [
+            {
+              "level": 2,
+              "text": "推荐工作流（Workflow）",
+              "slug": "推荐工作流-workflow"
+            },
+            {
+              "level": 2,
+              "text": "命令速查总表",
+              "slug": "命令速查总表"
+            },
+            {
+              "level": 3,
+              "text": "创建类（CREATE）—— 从零设计",
+              "slug": "创建类-create-——-从零设计"
+            },
+            {
+              "level": 3,
+              "text": "评估类（EVALUATE）—— 诊断与打分",
+              "slug": "评估类-evaluate-——-诊断与打分"
+            },
+            {
+              "level": 3,
+              "text": "精炼类（REFINE）—— 高频微调",
+              "slug": "精炼类-refine-——-高频微调"
+            },
+            {
+              "level": 3,
+              "text": "简化类（SIMPLIFY）—— 做减法",
+              "slug": "简化类-simplify-——-做减法"
+            },
+            {
+              "level": 2,
+              "text": "高效使用小贴士",
+              "slug": "高效使用小贴士"
+            }
+          ]
         },
         {
           "title": "前端转 Agent 开发学习路线",
@@ -110,7 +523,65 @@
           "sectionId": "ai",
           "sectionTitle": "AI 与 Agent 工程",
           "summary": "前端工程师向 AI Agent 工程开发转型的核心能力地图、分阶段补齐周期…",
-          "readMinutes": 3
+          "readMinutes": 3,
+          "chapter": "02.2",
+          "headings": [
+            {
+              "level": 2,
+              "text": "周期评估与核心结论",
+              "slug": "周期评估与核心结论"
+            },
+            {
+              "level": 2,
+              "text": "分阶段技能地图",
+              "slug": "分阶段技能地图"
+            },
+            {
+              "level": 3,
+              "text": "第一阶段：后端与 LLM 工程底座（必学）",
+              "slug": "第一阶段-后端与-llm-工程底座-必学"
+            },
+            {
+              "level": 3,
+              "text": "第二阶段：Agent 进阶能力",
+              "slug": "第二阶段-agent-进阶能力"
+            },
+            {
+              "level": 2,
+              "text": "16 周可执行学习节奏",
+              "slug": "_16-周可执行学习节奏"
+            },
+            {
+              "level": 2,
+              "text": "Agent 核心知识架构与前端差异化优势",
+              "slug": "agent-核心知识架构与前端差异化优势"
+            },
+            {
+              "level": 3,
+              "text": "Agent 基础范式与框架选型",
+              "slug": "agent-基础范式与框架选型"
+            },
+            {
+              "level": 3,
+              "text": "非前端核心补齐点",
+              "slug": "非前端核心补齐点"
+            },
+            {
+              "level": 3,
+              "text": "前端背景的差异化核心优势：Agent 产品化能力",
+              "slug": "前端背景的差异化核心优势-agent-产品化能力"
+            },
+            {
+              "level": 3,
+              "text": "推荐进阶顺序",
+              "slug": "推荐进阶顺序"
+            },
+            {
+              "level": 2,
+              "text": "常见转型避坑清单",
+              "slug": "常见转型避坑清单"
+            }
+          ]
         },
         {
           "title": "Agent 框架与参考资料",
@@ -118,7 +589,40 @@
           "sectionId": "ai",
           "sectionTitle": "AI 与 Agent 工程",
           "summary": "主流 AI Agent 框架调研、Python 后端选型考量、参考布局网站与…",
-          "readMinutes": 2
+          "readMinutes": 2,
+          "chapter": "02.3",
+          "headings": [
+            {
+              "level": 2,
+              "text": "参考布局网站",
+              "slug": "参考布局网站"
+            },
+            {
+              "level": 2,
+              "text": "主流的 Agent 框架",
+              "slug": "主流的-agent-框架"
+            },
+            {
+              "level": 2,
+              "text": "后端改用 Python 的选型考量",
+              "slug": "后端改用-python-的选型考量"
+            },
+            {
+              "level": 2,
+              "text": "可优化点",
+              "slug": "可优化点"
+            },
+            {
+              "level": 2,
+              "text": "参考界面与布局截图",
+              "slug": "参考界面与布局截图"
+            },
+            {
+              "level": 2,
+              "text": "Skill 搭建灵感：X（Twitter）多语种 AI 热点挖掘",
+              "slug": "skill-搭建灵感-x-twitter-多语种-ai-热点挖掘"
+            }
+          ]
         },
         {
           "title": "大模型 HTTP API 调用示例（Python）",
@@ -126,18 +630,25 @@
           "sectionId": "ai",
           "sectionTitle": "AI 与 Agent 工程",
           "summary": "通过标准 HTTP POST 请求调用兼容 OpenAI 格式的大模型接口…",
-          "readMinutes": 2
+          "readMinutes": 2,
+          "chapter": "02.4",
+          "headings": [
+            {
+              "level": 2,
+              "text": "调用脚本示例",
+              "slug": "调用脚本示例"
+            }
+          ]
         }
       ]
     },
     {
       "id": "prompts",
       "index": "03",
-      "icon": "braces",
+      "en": "Prompts",
       "title": "提示词工程体系",
       "link": "/prompts/",
       "description": "跨项目沉淀的研发全流程口令、UI/UX 审查去噪、项目接手与浏览器回归模板。",
-      "columns": 2,
       "articles": [
         {
           "title": "frontend-workflow 调用模板",
@@ -145,7 +656,80 @@
           "sectionId": "prompts",
           "sectionTitle": "提示词工程体系",
           "summary": "frontend-workflow 全套 13 个子技能的标准化快捷调用模板…",
-          "readMinutes": 4
+          "readMinutes": 4,
+          "chapter": "03.1",
+          "headings": [
+            {
+              "level": 2,
+              "text": "子技能一览",
+              "slug": "子技能一览"
+            },
+            {
+              "level": 2,
+              "text": "clarify｜需求澄清",
+              "slug": "clarify-需求澄清"
+            },
+            {
+              "level": 2,
+              "text": "product-review｜产品需求评审",
+              "slug": "product-review-产品需求评审"
+            },
+            {
+              "level": 2,
+              "text": "tech-review｜后端方案与接口技术评审",
+              "slug": "tech-review-后端方案与接口技术评审"
+            },
+            {
+              "level": 2,
+              "text": "implementation-plan｜前端实现方案",
+              "slug": "implementation-plan-前端实现方案"
+            },
+            {
+              "level": 2,
+              "text": "ui-review｜界面与交互审查",
+              "slug": "ui-review-界面与交互审查"
+            },
+            {
+              "level": 2,
+              "text": "api-spec｜从前端提炼接口契约草案",
+              "slug": "api-spec-从前端提炼接口契约草案"
+            },
+            {
+              "level": 2,
+              "text": "api-integration｜接口对接与联调",
+              "slug": "api-integration-接口对接与联调"
+            },
+            {
+              "level": 2,
+              "text": "implement｜按确认方案编码",
+              "slug": "implement-按确认方案编码"
+            },
+            {
+              "level": 2,
+              "text": "architecture-review｜实现架构解析与复用审查",
+              "slug": "architecture-review-实现架构解析与复用审查"
+            },
+            {
+              "level": 2,
+              "text": "code-review｜代码审查",
+              "slug": "code-review-代码审查"
+            },
+            {
+              "level": 2,
+              "text": "review-followup｜整改复审与审查意见核实",
+              "slug": "review-followup-整改复审与审查意见核实"
+            },
+            {
+              "level": 2,
+              "text": "test-acceptance｜回归测试与需求验收",
+              "slug": "test-acceptance-回归测试与需求验收"
+            },
+            {
+              "level": 2,
+              "text": "retrospective｜交付说明与复盘",
+              "slug": "retrospective-交付说明与复盘"
+            }
+          ]
         },
         {
           "title": "高频短指令与审查汇编",
@@ -153,7 +737,90 @@
           "sectionId": "prompts",
           "sectionTitle": "提示词工程体系",
           "summary": "日常高频复用的工程短指令、/swarm 多智能体对抗审查、极限性能优化重构与…",
-          "readMinutes": 5
+          "readMinutes": 5,
+          "chapter": "03.2",
+          "headings": [
+            {
+              "level": 2,
+              "text": "研发沟通与决策短指令",
+              "slug": "研发沟通与决策短指令"
+            },
+            {
+              "level": 3,
+              "text": "目标复述确认（防理解偏差）",
+              "slug": "目标复述确认-防理解偏差"
+            },
+            {
+              "level": 3,
+              "text": "方案收口指令",
+              "slug": "方案收口指令"
+            },
+            {
+              "level": 3,
+              "text": "未上线需求破坏性重构授权",
+              "slug": "未上线需求破坏性重构授权"
+            },
+            {
+              "level": 3,
+              "text": "前端主导 API 契约草案",
+              "slug": "前端主导-api-契约草案"
+            },
+            {
+              "level": 3,
+              "text": "沉淀经验为可复用提示词",
+              "slug": "沉淀经验为可复用提示词"
+            },
+            {
+              "level": 2,
+              "text": "多智能体审查与对抗复审",
+              "slug": "多智能体审查与对抗复审"
+            },
+            {
+              "level": 3,
+              "text": "干净上下文对抗式 Code Review",
+              "slug": "干净上下文对抗式-code-review"
+            },
+            {
+              "level": 3,
+              "text": "/swarm 全项目并行审查与功能回归",
+              "slug": "swarm-全项目并行审查与功能回归"
+            },
+            {
+              "level": 2,
+              "text": "极限性能优化与代码瘦身",
+              "slug": "极限性能优化与代码瘦身"
+            },
+            {
+              "level": 3,
+              "text": "完整 6 条纪律性能优化模板",
+              "slug": "完整-6-条纪律性能优化模板"
+            },
+            {
+              "level": 3,
+              "text": "高标准工程短指令集（极限锚定 / 许愿式）",
+              "slug": "高标准工程短指令集-极限锚定-许愿式"
+            },
+            {
+              "level": 2,
+              "text": "业务文案改写与个人效率工具",
+              "slug": "业务文案改写与个人效率工具"
+            },
+            {
+              "level": 3,
+              "text": "界面文案业务化改写",
+              "slug": "界面文案业务化改写"
+            },
+            {
+              "level": 3,
+              "text": "墨水屏极简总结推送约定",
+              "slug": "墨水屏极简总结推送约定"
+            },
+            {
+              "level": 3,
+              "text": "研发交付节拍备忘",
+              "slug": "研发交付节拍备忘"
+            }
+          ]
         },
         {
           "title": "研发专业术语速查",
@@ -161,7 +828,20 @@
           "sectionId": "prompts",
           "sectionTitle": "提示词工程体系",
           "summary": "研发全流程提示词通用专业术语对照与高风险绝对化短句替代指南",
-          "readMinutes": 4
+          "readMinutes": 4,
+          "chapter": "03.3",
+          "headings": [
+            {
+              "level": 2,
+              "text": "术语与可检验用法对照表",
+              "slug": "术语与可检验用法对照表"
+            },
+            {
+              "level": 2,
+              "text": "高风险绝对化短句替代清单",
+              "slug": "高风险绝对化短句替代清单"
+            }
+          ]
         },
         {
           "title": "SaleSmartly 风格后台管理端设计提示词",
@@ -169,7 +849,20 @@
           "sectionId": "prompts",
           "sectionTitle": "提示词工程体系",
           "summary": "适用场景：从零设计或重构现代 B2B SaaS 工作台（三层悬浮呼吸壳 +…",
-          "readMinutes": 4
+          "readMinutes": 4,
+          "chapter": "03.4",
+          "headings": [
+            {
+              "level": 2,
+              "text": "完整设计系统提示词",
+              "slug": "完整设计系统提示词"
+            },
+            {
+              "level": 2,
+              "text": "两个让复刻效果翻倍的实战小贴士",
+              "slug": "两个让复刻效果翻倍的实战小贴士"
+            }
+          ]
         },
         {
           "title": "UI 专项排查与去噪提示词",
@@ -177,7 +870,25 @@
           "sectionId": "prompts",
           "sectionTitle": "提示词工程体系",
           "summary": "补充 frontend-workflow ui-review 的专项细粒度模…",
-          "readMinutes": 3
+          "readMinutes": 3,
+          "chapter": "03.5",
+          "headings": [
+            {
+              "level": 2,
+              "text": "清理冗余提示文案（做文案减法）",
+              "slug": "清理冗余提示文案-做文案减法"
+            },
+            {
+              "level": 2,
+              "text": "筛选项级联逻辑诊断",
+              "slug": "筛选项级联逻辑诊断"
+            },
+            {
+              "level": 2,
+              "text": "UI 优化实战备忘",
+              "slug": "ui-优化实战备忘"
+            }
+          ]
         },
         {
           "title": "UI 优化关键词库",
@@ -185,7 +896,90 @@
           "sectionId": "prompts",
           "sectionTitle": "提示词工程体系",
           "summary": "可直接复制追加进 AI 提示词的 UI 排错关键词与组合句，优先覆盖「视觉对…",
-          "readMinutes": 4
+          "readMinutes": 4,
+          "chapter": "03.6",
+          "headings": [
+            {
+              "level": 2,
+              "text": "高频组合示例与修问题短句",
+              "slug": "高频组合示例与修问题短句"
+            },
+            {
+              "level": 3,
+              "text": "一键复制组合模板",
+              "slug": "一键复制组合模板"
+            },
+            {
+              "level": 3,
+              "text": "高频「修问题」专用短句",
+              "slug": "高频「修问题」专用短句"
+            },
+            {
+              "level": 2,
+              "text": "9 大核心优化维度词库",
+              "slug": "_9-大核心优化维度词库"
+            },
+            {
+              "level": 3,
+              "text": "布局与结构（Layout & Structure）",
+              "slug": "布局与结构-layout-structure"
+            },
+            {
+              "level": 3,
+              "text": "间距与节奏（Spacing & Rhythm）",
+              "slug": "间距与节奏-spacing-rhythm"
+            },
+            {
+              "level": 3,
+              "text": "对齐与秩序（Alignment & Order）",
+              "slug": "对齐与秩序-alignment-order"
+            },
+            {
+              "level": 3,
+              "text": "颜色与对比度（Color & Contrast）",
+              "slug": "颜色与对比度-color-contrast"
+            },
+            {
+              "level": 3,
+              "text": "文字与排版（Typography）",
+              "slug": "文字与排版-typography"
+            },
+            {
+              "level": 3,
+              "text": "组件与细节（Component Details）",
+              "slug": "组件与细节-component-details"
+            },
+            {
+              "level": 3,
+              "text": "视觉层级与重点（Hierarchy & Emphasis）",
+              "slug": "视觉层级与重点-hierarchy-emphasis"
+            },
+            {
+              "level": 3,
+              "text": "交互与状态（Interaction & States）",
+              "slug": "交互与状态-interaction-states"
+            },
+            {
+              "level": 3,
+              "text": "一致性与规范（Consistency）",
+              "slug": "一致性与规范-consistency"
+            },
+            {
+              "level": 2,
+              "text": "设计风格与补充短句",
+              "slug": "设计风格与补充短句"
+            },
+            {
+              "level": 3,
+              "text": "风格方向",
+              "slug": "风格方向"
+            },
+            {
+              "level": 3,
+              "text": "补充实用短句",
+              "slug": "补充实用短句"
+            }
+          ]
         },
         {
           "title": "网页 UI/UX 设计术语全景",
@@ -193,7 +987,50 @@
           "sectionId": "prompts",
           "sectionTitle": "提示词工程体系",
           "summary": "覆盖滚动视差、微交互动效、布局空间美学、视觉风格流派、信息架构、感知性能与…",
-          "readMinutes": 9
+          "readMinutes": 9,
+          "chapter": "03.7",
+          "headings": [
+            {
+              "level": 2,
+              "text": "3 套常用场景术语组合",
+              "slug": "_3-套常用场景术语组合"
+            },
+            {
+              "level": 2,
+              "text": "滚动与视差交互",
+              "slug": "滚动与视差交互"
+            },
+            {
+              "level": 2,
+              "text": "微交互与动效体验",
+              "slug": "微交互与动效体验"
+            },
+            {
+              "level": 2,
+              "text": "布局结构与空间体系",
+              "slug": "布局结构与空间体系"
+            },
+            {
+              "level": 2,
+              "text": "视觉风格与材质流派",
+              "slug": "视觉风格与材质流派"
+            },
+            {
+              "level": 2,
+              "text": "导航、信息架构与核心组件",
+              "slug": "导航、信息架构与核心组件"
+            },
+            {
+              "level": 2,
+              "text": "加载状态、感知性能与容错体验",
+              "slug": "加载状态、感知性能与容错体验"
+            },
+            {
+              "level": 2,
+              "text": "UX 底层法则与交互心理学",
+              "slug": "ux-底层法则与交互心理学"
+            }
+          ]
         },
         {
           "title": "项目接手分析提示词",
@@ -201,7 +1038,15 @@
           "sectionId": "prompts",
           "sectionTitle": "提示词工程体系",
           "summary": "接手陌生项目时使用，引导 AI 按 8 大固定维度输出带源码路径依据的全局架…",
-          "readMinutes": 2
+          "readMinutes": 2,
+          "chapter": "03.8",
+          "headings": [
+            {
+              "level": 2,
+              "text": "完整接手分析提示词",
+              "slug": "完整接手分析提示词"
+            }
+          ]
         },
         {
           "title": "浏览器回归与排查提示词",
@@ -209,7 +1054,30 @@
           "sectionId": "prompts",
           "sectionTitle": "提示词工程体系",
           "summary": "适用场景：借助浏览器自动化工具执行表单回归、接口失败审计、性能 LCP…",
-          "readMinutes": 2
+          "readMinutes": 2,
+          "chapter": "03.9",
+          "headings": [
+            {
+              "level": 2,
+              "text": "表单填写回归",
+              "slug": "表单填写回归"
+            },
+            {
+              "level": 2,
+              "text": "网络排查审计",
+              "slug": "网络排查审计"
+            },
+            {
+              "level": 2,
+              "text": "性能健康检查",
+              "slug": "性能健康检查"
+            },
+            {
+              "level": 2,
+              "text": "弱网体验评估",
+              "slug": "弱网体验评估"
+            }
+          ]
         },
         {
           "title": "提示词结构化优化模板",
@@ -217,18 +1085,25 @@
           "sectionId": "prompts",
           "sectionTitle": "提示词工程体系",
           "summary": "将口语化、模糊的需求改写为模型无关、结构清晰、带可验收指标与防幻觉门禁的工业…",
-          "readMinutes": 2
+          "readMinutes": 2,
+          "chapter": "03.10",
+          "headings": [
+            {
+              "level": 2,
+              "text": "完整 Prompt 改写引擎模板",
+              "slug": "完整-prompt-改写引擎模板"
+            }
+          ]
         }
       ]
     },
     {
       "id": "indie",
       "index": "04",
-      "icon": "compass",
+      "en": "Indie",
       "title": "独立开发与方法论",
       "link": "/indie/",
       "description": "个人独立产品的市场切入、纯广告变现模型与高辨识度视觉风格沉淀。",
-      "columns": 1,
       "articles": [
         {
           "title": "出海小游戏品类与美术风格调研",
@@ -236,7 +1111,50 @@
           "sectionId": "indie",
           "sectionTitle": "独立开发与方法论",
           "summary": "纯 IAA 个人独立小游戏品类选型、广告留存模型、技术栈与高辨识度美术风格库",
-          "readMinutes": 3
+          "readMinutes": 3,
+          "chapter": "04.1",
+          "headings": [
+            {
+              "level": 2,
+              "text": "目前（2025—2026）最火热的小游戏品类",
+              "slug": "目前-2025—2026-最火热的小游戏品类"
+            },
+            {
+              "level": 3,
+              "text": "广告埋点铁律（保留存）",
+              "slug": "广告埋点铁律-保留存"
+            },
+            {
+              "level": 3,
+              "text": "免费冷启动杠杆",
+              "slug": "免费冷启动杠杆"
+            },
+            {
+              "level": 3,
+              "text": "纯 IAA 变现三层解压公式",
+              "slug": "纯-iaa-变现三层解压公式"
+            },
+            {
+              "level": 2,
+              "text": "技术栈选型",
+              "slug": "技术栈选型"
+            },
+            {
+              "level": 2,
+              "text": "美术风格库",
+              "slug": "美术风格库"
+            },
+            {
+              "level": 3,
+              "text": "「超粗黑线极简蠢萌糖果平涂风」（Chunky Black-Ink Candy Toybox）",
+              "slug": "「超粗黑线极简蠢萌糖果平涂风」-chunky-black-ink-candy-toybox"
+            },
+            {
+              "level": 3,
+              "text": "《Draft Showdown》角色拟人化参考描述",
+              "slug": "《draft-showdown》角色拟人化参考描述"
+            }
+          ]
         }
       ]
     }

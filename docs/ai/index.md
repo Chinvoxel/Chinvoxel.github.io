@@ -1,3 +1,8 @@
+---
+layout: part
+part: ai
+---
+
 # AI 与 Agent 工程
 
 > 记录从资深前端向 AI Agent 工程化演进的技能手册、学习路线、框架选型与 API 调用实践。

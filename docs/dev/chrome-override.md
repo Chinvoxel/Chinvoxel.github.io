@@ -1,3 +1,8 @@
+---
+chapter: "01.3"
+part: dev
+---
+
 # 使用 Chrome Override 拦截修改线上接口数据
 
 > 前端紧急线上排障指南：无需搭建本地环境，利用 Chrome DevTools「替换内容（Override content）」功能零代码拦截并篡改线上 API 响应 JSON，快速验证修复假设。

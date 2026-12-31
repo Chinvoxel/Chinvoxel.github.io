@@ -1,3 +1,8 @@
+---
+chapter: "02.1"
+part: ai
+---
+
 # Impeccable UI 设计技能指南
 
 > AI 辅助 UI/UX 设计技能包 [Impeccable 官方入门教程](https://impeccable.style/tutorials/getting-started) 速查手册，内置常见“AI 味丑界面”反模式拦截机制。推荐工作流置顶，便于上手即用。

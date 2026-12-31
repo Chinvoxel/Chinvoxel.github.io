@@ -1,5 +1,6 @@
 import fs from 'node:fs'
 import path from 'node:path'
+import { spawnSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 import { runSecurityCheck } from './security-check.mjs'
 
@@ -8,12 +9,14 @@ const BLOG_ROOT = path.resolve(__dirname, '..')
 const DOCS_DIR = path.join(BLOG_ROOT, 'docs')
 const GENERATED_META_PATH = path.join(DOCS_DIR, '.vitepress', 'articles.generated.json')
 const NOTES_ROOT = process.env.NOTES_DIR || '/Users/chinvoxel/SublimeMD'
+/** 与笔记仓库共用同一份敏感信息门禁，避免两边规则漂移 */
+const NOTES_GATE = path.join(NOTES_ROOT, '.githooks', 'pre-commit')
 
 const SECTION_META = {
   dev: {
     id: 'dev',
     index: '01',
-    icon: 'terminal',
+    en: 'Engineering',
     title: '研发与排障',
     link: '/dev/',
     description: '现代前端编码规范、日常终端与正则速查、线上故障定位实操与 Python 笔记。',
@@ -21,7 +24,7 @@ const SECTION_META = {
   ai: {
     id: 'ai',
     index: '02',
-    icon: 'workflow',
+    en: 'Agents',
     title: 'AI 与 Agent 工程',
     link: '/ai/',
     description: '从前端工程迈向 AI Agent 开发的技能手册、框架对比与大模型原生调用实践。',
@@ -29,7 +32,7 @@ const SECTION_META = {
   prompts: {
     id: 'prompts',
     index: '03',
-    icon: 'braces',
+    en: 'Prompts',
     title: '提示词工程体系',
     link: '/prompts/',
     description: '跨项目沉淀的研发全流程口令、UI/UX 审查去噪、项目接手与浏览器回归模板。',
@@ -37,7 +40,7 @@ const SECTION_META = {
   indie: {
     id: 'indie',
     index: '04',
-    icon: 'compass',
+    en: 'Indie',
     title: '独立开发与方法论',
     link: '/indie/',
     description: '个人独立产品的市场切入、纯广告变现模型与高辨识度视觉风格沉淀。',
@@ -222,7 +225,18 @@ function rewriteInternalLinks(markdown, srcAbs) {
   })
 }
 
-function syncOne(item) {
+/**
+ * 写入手册编号 frontmatter（chapter / part）；源文件自带 frontmatter 时并入其中
+ * @param {string} content 正文
+ * @param {{ chapter: string, part: string }} meta 手册编号信息
+ */
+function injectManualFrontmatter(content, meta) {
+  const lines = [`chapter: "${meta.chapter}"`, `part: ${meta.part}`].join('\n')
+  if (/^---\r?\n/.test(content)) return content.replace(/^---\r?\n/, `---\n${lines}\n`)
+  return `---\n${lines}\n---\n\n${content}`
+}
+
+function syncOne(item, chapter) {
   const srcAbs = path.join(NOTES_ROOT, item.src)
   if (!fs.existsSync(srcAbs)) {
     throw new Error(`白名单源文件不存在: ${srcAbs}`)
@@ -261,10 +275,12 @@ function syncOne(item) {
   // 3. 防止正文裸 {{...}} 触发 VitePress Vue 模板报错
   content = escapeBareMustache(content)
 
-  // 4. 收敛多余空行并落盘
+  // 4. 收敛多余空行，注入手册编号 frontmatter 并落盘
   content = content.replace(/\n{3,}/g, '\n\n').trim() + '\n'
+  const part = item.dst.split('/')[0]
+  content = injectManualFrontmatter(content, { chapter, part })
   fs.writeFileSync(dstAbs, content, 'utf8')
-  return extractArticleMeta(item.dst, content)
+  return { ...extractArticleMeta(item.dst, content), chapter, headings: extractHeadings(content) }
 }
 
 function stripInlineMarkdown(raw) {
@@ -275,6 +291,73 @@ function stripInlineMarkdown(raw) {
     .replace(/\*([^*]+)\*/g, '$1')
     .replace(/\s+/g, ' ')
     .trim()
+}
+
+/**
+ * 手写编号前缀（如 "1. "、"2.1 "、"一、"），渲染时由 CSS 计数器统一编号。
+ * 必须与 docs/.vitepress/markdown/article.ts 中的 HEADING_NO_RE 保持一致。
+ */
+const HEADING_NO_RE = /^(?:\d+(?:\.\d+)*[.、]\s*|\d+\.\d+\s+|[一二三四五六七八九十]+[、.]\s*)/
+
+/** 与 VitePress 1.6 内置 slugify 完全一致（node/chunk 中的 rSpecial 规则），保证锚点对得上 */
+const SLUG_CONTROL = /[\u0000-\u001f]/g
+const SLUG_SPECIAL = /[\s~`!@#$%^&*()\-_+=[\]{}|\\;:"'“”‘’<>,.?/]+/g
+const SLUG_COMBINING = /[\u0300-\u036F]/g
+function slugify(str) {
+  return str
+    .normalize('NFKD')
+    .replace(SLUG_COMBINING, '')
+    .replace(SLUG_CONTROL, '')
+    .replace(SLUG_SPECIAL, '-')
+    .replace(/-{2,}/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .replace(/^(\d)/, '_$1')
+    .toLowerCase()
+}
+
+/** 近似 markdown-it-anchor 的 getTokensText：只保留文本与行内代码内容 */
+function headingPlainText(raw) {
+  return raw
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/<[^>]+>/g, '')
+    .replace(/`([^`]+)`/g, '$1')
+    .replace(/(\*\*|__)(.+?)\1/g, '$2')
+    .replace(/(\*|_)(.+?)\1/g, '$2')
+    .replace(/\\([\\`*_{}[\]()#+\-.!|])/g, '$1')
+    .replace(/&amp;/g, '&')
+    .trim()
+}
+
+/**
+ * 提取 h2/h3 小标题（跳过代码围栏），slug 去重规则与 markdown-it-anchor 一致（全级别计数，-1/-2 后缀）
+ * @returns {{ level: 2 | 3, text: string, slug: string }[]}
+ */
+function extractHeadings(markdown) {
+  const body = markdown.replace(/^---\n[\s\S]*?\n---\n/, '')
+  const used = new Set()
+  const headings = []
+  let fence = ''
+  for (const line of body.split(/\r?\n/)) {
+    const fm = line.match(/^\s*(`{3,}|~{3,})(.*)$/)
+    if (fm) {
+      if (!fence) fence = fm[1]
+      else if (fm[1][0] === fence[0] && fm[1].length >= fence.length && !fm[2].trim()) fence = ''
+      continue
+    }
+    if (fence) continue
+    const hm = line.match(/^(#{1,6})\s+(.+?)\s*#*\s*$/)
+    if (!hm) continue
+    const level = hm[1].length
+    const raw = level === 2 || level === 3 ? hm[2].replace(HEADING_NO_RE, '') : hm[2]
+    const text = headingPlainText(raw)
+    const base = slugify(text)
+    let slug = base
+    for (let i = 1; used.has(slug); i++) slug = `${base}-${i}`
+    used.add(slug)
+    if (level === 2 || level === 3) headings.push({ level, text, slug })
+  }
+  return headings
 }
 
 function extractArticleMeta(dstRel, markdown) {
@@ -340,6 +423,24 @@ function extractArticleMeta(dstRel, markdown) {
   }
 }
 
+/**
+ * 同步前对白名单源文件执行笔记仓库的敏感信息门禁（fail-closed：门禁缺失或命中均中止同步）
+ */
+function runNotesGate() {
+  if (!fs.existsSync(NOTES_GATE)) {
+    throw new Error(`笔记仓库敏感信息门禁不存在: ${NOTES_GATE}`)
+  }
+  const result = spawnSync('sh', [NOTES_GATE, '--files', ...WHITELIST.map((item) => item.src)], {
+    cwd: NOTES_ROOT,
+    stdio: 'inherit',
+  })
+  if (result.error) throw result.error
+  if (result.status !== 0) {
+    throw new Error(`白名单源文件未通过敏感信息门禁（exit ${result.status ?? 'unknown'}），已中止同步`)
+  }
+  console.log(`🔐 笔记源门禁通过：${WHITELIST.length} 篇白名单源文件 0 处敏感信息。`)
+}
+
 function writeGeneratedMetadata(articles) {
   const byLink = new Map(articles.map((a) => [a.link, a]))
   const featured = FEATURED_LINKS.map((link) => byLink.get(link)).filter(Boolean)
@@ -348,7 +449,6 @@ function writeGeneratedMetadata(articles) {
     const sectionArticles = articles.filter((a) => a.sectionId === meta.id)
     return {
       ...meta,
-      columns: sectionArticles.length >= 6 ? 2 : 1,
       articles: sectionArticles,
     }
   })
@@ -372,11 +472,19 @@ function main() {
   }
 
   console.log(`🚀 开始白名单同步（源目录: ${NOTES_ROOT} -> 博客: ${DOCS_DIR}）...`)
+  runNotesGate()
   const articles = []
+  /** 各部分内的章节序号：按白名单顺序递增，生成 "01.3" 形式的章节号 */
+  const chapterCount = new Map()
   for (const item of WHITELIST) {
-    const meta = syncOne(item)
+    const sectionId = item.dst.split('/')[0]
+    const section = SECTION_META[sectionId]
+    if (!section) throw new Error(`白名单目标目录未在 SECTION_META 中登记: ${item.dst}`)
+    const n = (chapterCount.get(sectionId) ?? 0) + 1
+    chapterCount.set(sectionId, n)
+    const meta = syncOne(item, `${section.index}.${n}`)
     articles.push(meta)
-    console.log(`  ✓ ${item.src} -> docs/${item.dst} (${meta.readMinutes} min)`)
+    console.log(`  ✓ §${meta.chapter} ${item.src} -> docs/${item.dst} (${meta.readMinutes} min)`)
   }
   console.log(`📦 共安全同步 ${WHITELIST.length} 篇白名单文档。`)
 

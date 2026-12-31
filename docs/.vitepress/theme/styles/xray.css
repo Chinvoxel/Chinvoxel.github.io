@@ -1,0 +1,268 @@
+/*
+ * X 光模式：12 列栅格 + 8pt 基线 + 像素标尺 + 十字准星 + 元素规格标签
+ * 默认隐藏，仅在 body.xray 激活且非触屏桌面端生效。
+ */
+.xr {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+
+.xr-cols {
+  position: absolute;
+  inset: 0;
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: 0 var(--pad);
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--gap);
+}
+
+.xr-cols i {
+  background: color-mix(in oklch, var(--blue) 6%, transparent);
+  border-left: 1px dashed color-mix(in oklch, var(--blue) 45%, transparent);
+  border-right: 1px dashed color-mix(in oklch, var(--blue) 45%, transparent);
+}
+
+.xr-base {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0 7px,
+    color-mix(in oklch, var(--blue) 12%, transparent) 7px 8px
+  );
+}
+
+.rx,
+.ry {
+  position: fixed;
+  z-index: 60;
+  background: var(--paper);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.25s;
+  overflow: hidden;
+}
+
+.rx {
+  top: 0;
+  left: 18px;
+  right: 0;
+  height: 18px;
+  border-bottom: 1px solid var(--blue);
+}
+
+.ry {
+  top: 18px;
+  left: 0;
+  bottom: 0;
+  width: 18px;
+  border-right: 1px solid var(--blue);
+}
+
+.rx::before {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  height: 5px;
+  background: repeating-linear-gradient(to right, var(--blue) 0 1px, transparent 1px 8px);
+  opacity: 0.55;
+}
+
+.ry::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 5px;
+  background: repeating-linear-gradient(to bottom, var(--blue) 0 1px, transparent 1px 8px);
+  opacity: 0.55;
+}
+
+.rx .tick,
+.ry .tick {
+  position: absolute;
+  font: 400 8.5px/1 var(--f-mono);
+  color: var(--blue);
+}
+
+.rx .tick {
+  top: 3px;
+  transform: translateX(3px);
+}
+
+.ry .tick {
+  left: 2px;
+  transform: rotate(-90deg) translateX(-100%);
+  transform-origin: 0 0;
+}
+
+.rc {
+  position: fixed;
+  z-index: 61;
+  top: 0;
+  left: 0;
+  width: 18px;
+  height: 18px;
+  background: var(--blue);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s;
+}
+
+.xr-mk {
+  position: absolute;
+  background: var(--ink);
+}
+
+.rx .xr-mk {
+  top: 0;
+  bottom: 0;
+  width: 1px;
+}
+
+.ry .xr-mk {
+  left: 0;
+  right: 0;
+  height: 1px;
+}
+
+.xr-mk b {
+  position: absolute;
+  font: 400 8.5px/1 var(--f-mono);
+  color: var(--paper);
+  background: var(--ink);
+  padding: 2px 3px;
+  white-space: nowrap;
+}
+
+.rx .xr-mk b {
+  top: 3px;
+  left: 3px;
+}
+
+.ry .xr-mk b {
+  left: 1px;
+  top: 3px;
+}
+
+.xh,
+.xv {
+  position: fixed;
+  z-index: 59;
+  background: color-mix(in oklch, var(--blue) 68%, transparent);
+  pointer-events: none;
+  opacity: 0;
+}
+
+.xh {
+  left: 0;
+  right: 0;
+  height: 1px;
+}
+
+.xv {
+  top: 0;
+  bottom: 0;
+  width: 1px;
+}
+
+.xr-legend {
+  position: fixed;
+  right: 24px;
+  bottom: 20px;
+  z-index: 62;
+  background: var(--blue);
+  color: var(--paper);
+  padding: 8px 12px;
+  display: none;
+  align-items: center;
+  gap: 14px;
+}
+
+.xr-legend a,
+.xr-legend button {
+  color: var(--paper);
+  border-bottom: 1px solid color-mix(in oklch, var(--paper) 65%, transparent);
+}
+
+.xr-legend a:hover,
+.xr-legend button:hover {
+  border-bottom-color: var(--paper);
+}
+
+body.xray {
+  padding-top: 18px;
+}
+
+body.xray .rh {
+  top: 18px;
+}
+
+body.xray .xr,
+body.xray .rx,
+body.xray .ry,
+body.xray .rc,
+body.xray .xh,
+body.xray .xv {
+  opacity: 1;
+}
+
+body.xray .xr-legend {
+  display: flex;
+}
+
+body.xray [data-spec] {
+  outline: 1px dashed var(--blue);
+  outline-offset: 3px;
+  position: relative;
+}
+
+body.xray [data-spec]::after {
+  content: attr(data-spec);
+  position: absolute;
+  left: -1px;
+  top: -21px;
+  background: var(--blue);
+  color: var(--paper);
+  font: 400 9.5px/1 var(--f-mono);
+  letter-spacing: 0.05em;
+  padding: 4px 6px;
+  white-space: nowrap;
+  z-index: 31;
+  text-transform: uppercase;
+  pointer-events: none;
+}
+
+@media (max-width: 767px), (hover: none) and (pointer: coarse) {
+  .xr,
+  .rx,
+  .ry,
+  .rc,
+  .xh,
+  .xv,
+  .xr-legend {
+    display: none !important;
+  }
+
+  body.xray {
+    padding-top: 0;
+  }
+
+  body.xray .rh {
+    top: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xr,
+  .rx,
+  .ry,
+  .rc {
+    transition: none;
+  }
+}
