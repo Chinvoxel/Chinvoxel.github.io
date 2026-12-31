@@ -2,12 +2,12 @@
 import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
 import { useData } from 'vitepress'
 
-/** Giscus 配置保持不变（pathname 映射），保证已有评论不丢 */
+/** Giscus 配置：挂载在博客主仓库 Discussions（pathname 映射） */
 const GISCUS_CONFIG = {
-  repo: 'Chinvoxel/comment',
-  repoId: 'R_kgDOH9hZSg',
+  repo: 'Chinvoxel/Chinvoxel.github.io',
+  repoId: 'MDEwOlJlcG9zaXRvcnkxOTgxMzg5OTE=',
   category: 'Announcements',
-  categoryId: 'DIC_kwDOH9hZSs4CRUpZ',
+  categoryId: 'DIC_kwDOC89cb84DO1aP',
   mapping: 'pathname',
   strict: '0',
   reactionsEnabled: '1',
