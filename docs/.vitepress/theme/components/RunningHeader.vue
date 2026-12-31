@@ -64,6 +64,14 @@ function goHomeAnchor(anchorId: string): void {
       <div class="rh-mid mono">{{ middle }}</div>
       <nav class="rh-right" aria-label="站点导航">
         <a class="mono rh-link rh-desk" href="/#toc" @click.prevent="goHomeAnchor('toc')">目录</a>
+        <a
+          class="mono rh-link rh-desk"
+          :class="{ 'is-on': frontmatter.layout === 'colophon' }"
+          :aria-current="frontmatter.layout === 'colophon' ? 'page' : undefined"
+          href="/colophon"
+        >
+          构造
+        </a>
         <a class="mono rh-link rh-desk" href="/#log" @click.prevent="goHomeAnchor('log')">日志</a>
         <button
           v-if="xraySupported"
@@ -123,7 +131,7 @@ function goHomeAnchor(anchorId: string): void {
 .rh-mid {
   color: var(--ink-2);
   text-align: center;
-  max-width: 560px;
+  max-width: 440px;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -133,7 +141,7 @@ function goHomeAnchor(anchorId: string): void {
   display: flex;
   justify-content: flex-end;
   align-items: center;
-  gap: 22px;
+  gap: 18px;
 }
 
 .rh-right :deep(.rh-link) {
@@ -154,7 +162,7 @@ function goHomeAnchor(anchorId: string): void {
   height: 30px;
   padding: 0 6px 0 10px;
   border: 1px solid var(--rule);
-  width: 200px;
+  width: 184px;
   color: var(--ink-3);
   font-size: 13px;
   transition: border-color 0.18s;

@@ -12,10 +12,6 @@ const year = blogMeta.generatedAt ? new Date(blogMeta.generatedAt).getUTCFullYea
         <p class="mono">Colophon</p>
         <a class="c-link" href="/colophon">本手册的构造 →</a>
       </div>
-      <div class="c-mid">
-        <p>正文 PingFang SC，标题 Noto Serif SC 与 Source Serif 4，标注 Departure Mono。</p>
-        <p>由 VitePress 构建，笔记源自 SublimeMD，持续修订。</p>
-      </div>
       <div class="c-right">
         <p class="shortcuts">
           <span><span class="kbd">⌘K</span> 搜索</span>
@@ -36,19 +32,16 @@ const year = blogMeta.generatedAt ? new Date(blogMeta.generatedAt).getUTCFullYea
   margin-top: 72px;
   border-top: 1px solid var(--ink);
   padding: 22px 0 64px;
-  display: grid;
-  grid-template-columns: repeat(12, minmax(0, 1fr));
-  column-gap: var(--gap);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
   color: var(--ink-2);
   font-size: 13px;
 }
 
 .colophon .mono {
   color: var(--ink-3);
-}
-
-.c-left {
-  grid-column: 1 / span 3;
 }
 
 .c-link {
@@ -63,20 +56,11 @@ const year = blogMeta.generatedAt ? new Date(blogMeta.generatedAt).getUTCFullYea
   color: var(--blue);
 }
 
-.c-mid {
-  grid-column: 4 / span 5;
-}
-
 .c-right {
-  grid-column: 9 / span 4;
   display: flex;
   flex-direction: column;
   align-items: flex-end;
   text-align: right;
-}
-
-.colophon p + p {
-  margin-top: 4px;
 }
 
 .shortcuts {
@@ -105,40 +89,17 @@ const year = blogMeta.generatedAt ? new Date(blogMeta.generatedAt).getUTCFullYea
   }
 }
 
-@media (max-width: 1199px) {
-  .colophon {
-    grid-template-columns: 1fr 1fr;
-    row-gap: 20px;
-  }
-
-  .c-left {
-    grid-column: 1;
-  }
-
-  .c-mid {
-    grid-column: 1 / -1;
-    order: 3;
-  }
-
-  .c-right {
-    grid-column: 2;
-  }
-}
-
 @media (max-width: 767px) {
   .colophon {
-    grid-template-columns: 1fr;
+    flex-direction: column;
+    gap: 20px;
     margin-top: 48px;
     padding-bottom: 48px;
   }
 
-  .c-left,
-  .c-mid,
   .c-right {
-    grid-column: 1;
     text-align: left;
     align-items: flex-start;
-    order: unset;
   }
 }
 </style>
