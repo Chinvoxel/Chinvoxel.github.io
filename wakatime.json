@@ -1,0 +1,1853 @@
+{
+  "generatedAt": "2026-12-31T07:30:45.445Z",
+  "source": "wakatime-share",
+  "rangeLabel": "最近 365 天",
+  "totalSeconds": 4811481,
+  "todaySeconds": 5838,
+  "streakDays": 4,
+  "languages": [
+    {
+      "name": "Vue",
+      "percent": 32.3
+    },
+    {
+      "name": "TypeScript",
+      "percent": 25.2
+    },
+    {
+      "name": "Markdown",
+      "percent": 8.6
+    },
+    {
+      "name": "Python",
+      "percent": 3.8
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-01-01",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-01-02",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-01-03",
+      "count": 68,
+      "seconds": 4096
+    },
+    {
+      "date": "2026-01-04",
+      "count": 291,
+      "seconds": 17438
+    },
+    {
+      "date": "2026-01-05",
+      "count": 501,
+      "seconds": 30074
+    },
+    {
+      "date": "2026-01-06",
+      "count": 459,
+      "seconds": 27558
+    },
+    {
+      "date": "2026-01-07",
+      "count": 389,
+      "seconds": 23320
+    },
+    {
+      "date": "2026-01-08",
+      "count": 424,
+      "seconds": 25417
+    },
+    {
+      "date": "2026-01-09",
+      "count": 264,
+      "seconds": 15865
+    },
+    {
+      "date": "2026-01-10",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-01-11",
+      "count": 350,
+      "seconds": 20999
+    },
+    {
+      "date": "2026-01-12",
+      "count": 463,
+      "seconds": 27755
+    },
+    {
+      "date": "2026-01-13",
+      "count": 501,
+      "seconds": 30087
+    },
+    {
+      "date": "2026-01-14",
+      "count": 461,
+      "seconds": 27645
+    },
+    {
+      "date": "2026-01-15",
+      "count": 461,
+      "seconds": 27641
+    },
+    {
+      "date": "2026-01-16",
+      "count": 436,
+      "seconds": 26162
+    },
+    {
+      "date": "2026-01-17",
+      "count": 492,
+      "seconds": 29514
+    },
+    {
+      "date": "2026-01-18",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-01-19",
+      "count": 397,
+      "seconds": 23791
+    },
+    {
+      "date": "2026-01-20",
+      "count": 503,
+      "seconds": 30197
+    },
+    {
+      "date": "2026-01-21",
+      "count": 482,
+      "seconds": 28892
+    },
+    {
+      "date": "2026-01-22",
+      "count": 496,
+      "seconds": 29764
+    },
+    {
+      "date": "2026-01-23",
+      "count": 353,
+      "seconds": 21173
+    },
+    {
+      "date": "2026-01-24",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-01-25",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-01-26",
+      "count": 434,
+      "seconds": 26058
+    },
+    {
+      "date": "2026-01-27",
+      "count": 328,
+      "seconds": 19654
+    },
+    {
+      "date": "2026-01-28",
+      "count": 164,
+      "seconds": 9854
+    },
+    {
+      "date": "2026-01-29",
+      "count": 327,
+      "seconds": 19616
+    },
+    {
+      "date": "2026-01-30",
+      "count": 533,
+      "seconds": 31956
+    },
+    {
+      "date": "2026-01-31",
+      "count": 289,
+      "seconds": 17350
+    },
+    {
+      "date": "2026-02-01",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-02-02",
+      "count": 127,
+      "seconds": 7592
+    },
+    {
+      "date": "2026-02-03",
+      "count": 318,
+      "seconds": 19055
+    },
+    {
+      "date": "2026-02-04",
+      "count": 422,
+      "seconds": 25346
+    },
+    {
+      "date": "2026-02-05",
+      "count": 259,
+      "seconds": 15546
+    },
+    {
+      "date": "2026-02-06",
+      "count": 362,
+      "seconds": 21742
+    },
+    {
+      "date": "2026-02-07",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-02-08",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-02-09",
+      "count": 486,
+      "seconds": 29146
+    },
+    {
+      "date": "2026-02-10",
+      "count": 527,
+      "seconds": 31591
+    },
+    {
+      "date": "2026-02-11",
+      "count": 533,
+      "seconds": 31988
+    },
+    {
+      "date": "2026-02-12",
+      "count": 446,
+      "seconds": 26763
+    },
+    {
+      "date": "2026-02-13",
+      "count": 436,
+      "seconds": 26162
+    },
+    {
+      "date": "2026-02-14",
+      "count": 334,
+      "seconds": 20012
+    },
+    {
+      "date": "2026-02-15",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-02-16",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-02-17",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-02-18",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-02-19",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-02-20",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-02-21",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-02-22",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-02-23",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-02-24",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-02-25",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-02-26",
+      "count": 180,
+      "seconds": 10783
+    },
+    {
+      "date": "2026-02-27",
+      "count": 300,
+      "seconds": 17977
+    },
+    {
+      "date": "2026-02-28",
+      "count": 208,
+      "seconds": 12461
+    },
+    {
+      "date": "2026-03-01",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-03-02",
+      "count": 540,
+      "seconds": 32407
+    },
+    {
+      "date": "2026-03-03",
+      "count": 389,
+      "seconds": 23315
+    },
+    {
+      "date": "2026-03-04",
+      "count": 230,
+      "seconds": 13817
+    },
+    {
+      "date": "2026-03-05",
+      "count": 176,
+      "seconds": 10578
+    },
+    {
+      "date": "2026-03-06",
+      "count": 231,
+      "seconds": 13865
+    },
+    {
+      "date": "2026-03-07",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-03-08",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-03-09",
+      "count": 244,
+      "seconds": 14612
+    },
+    {
+      "date": "2026-03-10",
+      "count": 102,
+      "seconds": 6111
+    },
+    {
+      "date": "2026-03-11",
+      "count": 353,
+      "seconds": 21176
+    },
+    {
+      "date": "2026-03-12",
+      "count": 368,
+      "seconds": 22064
+    },
+    {
+      "date": "2026-03-13",
+      "count": 499,
+      "seconds": 29951
+    },
+    {
+      "date": "2026-03-14",
+      "count": 498,
+      "seconds": 29856
+    },
+    {
+      "date": "2026-03-15",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-03-16",
+      "count": 452,
+      "seconds": 27127
+    },
+    {
+      "date": "2026-03-17",
+      "count": 501,
+      "seconds": 30040
+    },
+    {
+      "date": "2026-03-18",
+      "count": 537,
+      "seconds": 32217
+    },
+    {
+      "date": "2026-03-19",
+      "count": 490,
+      "seconds": 29409
+    },
+    {
+      "date": "2026-03-20",
+      "count": 385,
+      "seconds": 23079
+    },
+    {
+      "date": "2026-03-21",
+      "count": 480,
+      "seconds": 28798
+    },
+    {
+      "date": "2026-03-22",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-03-23",
+      "count": 482,
+      "seconds": 28910
+    },
+    {
+      "date": "2026-03-24",
+      "count": 515,
+      "seconds": 30884
+    },
+    {
+      "date": "2026-03-25",
+      "count": 450,
+      "seconds": 26988
+    },
+    {
+      "date": "2026-03-26",
+      "count": 431,
+      "seconds": 25845
+    },
+    {
+      "date": "2026-03-27",
+      "count": 260,
+      "seconds": 15591
+    },
+    {
+      "date": "2026-03-28",
+      "count": 139,
+      "seconds": 8356
+    },
+    {
+      "date": "2026-03-29",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-03-30",
+      "count": 172,
+      "seconds": 10330
+    },
+    {
+      "date": "2026-03-31",
+      "count": 334,
+      "seconds": 20049
+    },
+    {
+      "date": "2026-04-01",
+      "count": 572,
+      "seconds": 34342
+    },
+    {
+      "date": "2026-04-02",
+      "count": 406,
+      "seconds": 24343
+    },
+    {
+      "date": "2026-04-03",
+      "count": 431,
+      "seconds": 25871
+    },
+    {
+      "date": "2026-04-04",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-04-05",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-04-06",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-04-07",
+      "count": 477,
+      "seconds": 28639
+    },
+    {
+      "date": "2026-04-08",
+      "count": 438,
+      "seconds": 26273
+    },
+    {
+      "date": "2026-04-09",
+      "count": 503,
+      "seconds": 30188
+    },
+    {
+      "date": "2026-04-10",
+      "count": 489,
+      "seconds": 29362
+    },
+    {
+      "date": "2026-04-11",
+      "count": 372,
+      "seconds": 22320
+    },
+    {
+      "date": "2026-04-12",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-04-13",
+      "count": 470,
+      "seconds": 28202
+    },
+    {
+      "date": "2026-04-14",
+      "count": 430,
+      "seconds": 25778
+    },
+    {
+      "date": "2026-04-15",
+      "count": 235,
+      "seconds": 14079
+    },
+    {
+      "date": "2026-04-16",
+      "count": 463,
+      "seconds": 27797
+    },
+    {
+      "date": "2026-04-17",
+      "count": 316,
+      "seconds": 18942
+    },
+    {
+      "date": "2026-04-18",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-04-19",
+      "count": 348,
+      "seconds": 20871
+    },
+    {
+      "date": "2026-04-20",
+      "count": 752,
+      "seconds": 45107
+    },
+    {
+      "date": "2026-04-21",
+      "count": 550,
+      "seconds": 32998
+    },
+    {
+      "date": "2026-04-22",
+      "count": 384,
+      "seconds": 23047
+    },
+    {
+      "date": "2026-04-23",
+      "count": 218,
+      "seconds": 13064
+    },
+    {
+      "date": "2026-04-24",
+      "count": 318,
+      "seconds": 19104
+    },
+    {
+      "date": "2026-04-25",
+      "count": 380,
+      "seconds": 22809
+    },
+    {
+      "date": "2026-04-26",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-04-27",
+      "count": 337,
+      "seconds": 20229
+    },
+    {
+      "date": "2026-04-28",
+      "count": 379,
+      "seconds": 22754
+    },
+    {
+      "date": "2026-04-29",
+      "count": 423,
+      "seconds": 25371
+    },
+    {
+      "date": "2026-04-30",
+      "count": 211,
+      "seconds": 12682
+    },
+    {
+      "date": "2026-05-01",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-05-02",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-05-03",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-05-04",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-05-05",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-05-06",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-05-07",
+      "count": 44,
+      "seconds": 2659
+    },
+    {
+      "date": "2026-05-08",
+      "count": 325,
+      "seconds": 19527
+    },
+    {
+      "date": "2026-05-09",
+      "count": 184,
+      "seconds": 11027
+    },
+    {
+      "date": "2026-05-10",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-05-11",
+      "count": 167,
+      "seconds": 10018
+    },
+    {
+      "date": "2026-05-12",
+      "count": 213,
+      "seconds": 12772
+    },
+    {
+      "date": "2026-05-13",
+      "count": 121,
+      "seconds": 7274
+    },
+    {
+      "date": "2026-05-14",
+      "count": 373,
+      "seconds": 22401
+    },
+    {
+      "date": "2026-05-15",
+      "count": 246,
+      "seconds": 14733
+    },
+    {
+      "date": "2026-05-16",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-05-17",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-05-18",
+      "count": 144,
+      "seconds": 8644
+    },
+    {
+      "date": "2026-05-19",
+      "count": 186,
+      "seconds": 11153
+    },
+    {
+      "date": "2026-05-20",
+      "count": 345,
+      "seconds": 20671
+    },
+    {
+      "date": "2026-05-21",
+      "count": 285,
+      "seconds": 17118
+    },
+    {
+      "date": "2026-05-22",
+      "count": 257,
+      "seconds": 15444
+    },
+    {
+      "date": "2026-05-23",
+      "count": 341,
+      "seconds": 20466
+    },
+    {
+      "date": "2026-05-24",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-05-25",
+      "count": 46,
+      "seconds": 2733
+    },
+    {
+      "date": "2026-05-26",
+      "count": 2,
+      "seconds": 128
+    },
+    {
+      "date": "2026-05-27",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-05-28",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-05-29",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-05-30",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-05-31",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-06-01",
+      "count": 8,
+      "seconds": 475
+    },
+    {
+      "date": "2026-06-02",
+      "count": 85,
+      "seconds": 5071
+    },
+    {
+      "date": "2026-06-03",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-06-04",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-06-05",
+      "count": 7,
+      "seconds": 397
+    },
+    {
+      "date": "2026-06-06",
+      "count": 7,
+      "seconds": 390
+    },
+    {
+      "date": "2026-06-07",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-06-08",
+      "count": 92,
+      "seconds": 5507
+    },
+    {
+      "date": "2026-06-09",
+      "count": 27,
+      "seconds": 1600
+    },
+    {
+      "date": "2026-06-10",
+      "count": 168,
+      "seconds": 10055
+    },
+    {
+      "date": "2026-06-11",
+      "count": 0,
+      "seconds": 4
+    },
+    {
+      "date": "2026-06-12",
+      "count": 1,
+      "seconds": 43
+    },
+    {
+      "date": "2026-06-13",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-06-14",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-06-15",
+      "count": 71,
+      "seconds": 4287
+    },
+    {
+      "date": "2026-06-16",
+      "count": 101,
+      "seconds": 6082
+    },
+    {
+      "date": "2026-06-17",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-06-18",
+      "count": 167,
+      "seconds": 10007
+    },
+    {
+      "date": "2026-06-19",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-06-20",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-06-21",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-06-22",
+      "count": 198,
+      "seconds": 11908
+    },
+    {
+      "date": "2026-06-23",
+      "count": 358,
+      "seconds": 21505
+    },
+    {
+      "date": "2026-06-24",
+      "count": 407,
+      "seconds": 24441
+    },
+    {
+      "date": "2026-06-25",
+      "count": 370,
+      "seconds": 22226
+    },
+    {
+      "date": "2026-06-26",
+      "count": 373,
+      "seconds": 22402
+    },
+    {
+      "date": "2026-06-27",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-06-28",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-06-29",
+      "count": 332,
+      "seconds": 19926
+    },
+    {
+      "date": "2026-06-30",
+      "count": 261,
+      "seconds": 15670
+    },
+    {
+      "date": "2026-07-01",
+      "count": 254,
+      "seconds": 15226
+    },
+    {
+      "date": "2026-07-02",
+      "count": 178,
+      "seconds": 10692
+    },
+    {
+      "date": "2026-07-03",
+      "count": 259,
+      "seconds": 15529
+    },
+    {
+      "date": "2026-07-04",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-07-05",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-07-06",
+      "count": 156,
+      "seconds": 9388
+    },
+    {
+      "date": "2026-07-07",
+      "count": 127,
+      "seconds": 7628
+    },
+    {
+      "date": "2026-07-08",
+      "count": 168,
+      "seconds": 10053
+    },
+    {
+      "date": "2026-07-09",
+      "count": 160,
+      "seconds": 9575
+    },
+    {
+      "date": "2026-07-10",
+      "count": 164,
+      "seconds": 9865
+    },
+    {
+      "date": "2026-07-11",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-07-12",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-07-13",
+      "count": 353,
+      "seconds": 21193
+    },
+    {
+      "date": "2026-07-14",
+      "count": 125,
+      "seconds": 7488
+    },
+    {
+      "date": "2026-07-15",
+      "count": 27,
+      "seconds": 1613
+    },
+    {
+      "date": "2026-07-16",
+      "count": 54,
+      "seconds": 3261
+    },
+    {
+      "date": "2026-07-17",
+      "count": 1,
+      "seconds": 44
+    },
+    {
+      "date": "2026-07-18",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-07-19",
+      "count": 1,
+      "seconds": 54
+    },
+    {
+      "date": "2026-07-20",
+      "count": 61,
+      "seconds": 3670
+    },
+    {
+      "date": "2026-07-21",
+      "count": 108,
+      "seconds": 6472
+    },
+    {
+      "date": "2026-07-22",
+      "count": 208,
+      "seconds": 12481
+    },
+    {
+      "date": "2026-07-23",
+      "count": 106,
+      "seconds": 6334
+    },
+    {
+      "date": "2026-07-24",
+      "count": 120,
+      "seconds": 7221
+    },
+    {
+      "date": "2026-07-25",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-07-26",
+      "count": 90,
+      "seconds": 5387
+    },
+    {
+      "date": "2026-07-27",
+      "count": 176,
+      "seconds": 10552
+    },
+    {
+      "date": "2026-07-28",
+      "count": 135,
+      "seconds": 8108
+    },
+    {
+      "date": "2026-07-29",
+      "count": 414,
+      "seconds": 24840
+    },
+    {
+      "date": "2026-07-30",
+      "count": 200,
+      "seconds": 12004
+    },
+    {
+      "date": "2026-07-31",
+      "count": 218,
+      "seconds": 13054
+    },
+    {
+      "date": "2026-08-01",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-08-02",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-08-03",
+      "count": 196,
+      "seconds": 11739
+    },
+    {
+      "date": "2026-08-04",
+      "count": 314,
+      "seconds": 18812
+    },
+    {
+      "date": "2026-08-05",
+      "count": 118,
+      "seconds": 7062
+    },
+    {
+      "date": "2026-08-06",
+      "count": 98,
+      "seconds": 5870
+    },
+    {
+      "date": "2026-08-07",
+      "count": 60,
+      "seconds": 3583
+    },
+    {
+      "date": "2026-08-08",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-08-09",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-08-10",
+      "count": 428,
+      "seconds": 25688
+    },
+    {
+      "date": "2026-08-11",
+      "count": 367,
+      "seconds": 22005
+    },
+    {
+      "date": "2026-08-12",
+      "count": 403,
+      "seconds": 24160
+    },
+    {
+      "date": "2026-08-13",
+      "count": 419,
+      "seconds": 25145
+    },
+    {
+      "date": "2026-08-14",
+      "count": 405,
+      "seconds": 24271
+    },
+    {
+      "date": "2026-08-15",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-08-16",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-08-17",
+      "count": 182,
+      "seconds": 10912
+    },
+    {
+      "date": "2026-08-18",
+      "count": 183,
+      "seconds": 10999
+    },
+    {
+      "date": "2026-08-19",
+      "count": 34,
+      "seconds": 2039
+    },
+    {
+      "date": "2026-08-20",
+      "count": 168,
+      "seconds": 10076
+    },
+    {
+      "date": "2026-08-21",
+      "count": 465,
+      "seconds": 27929
+    },
+    {
+      "date": "2026-08-22",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-08-23",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-08-24",
+      "count": 358,
+      "seconds": 21481
+    },
+    {
+      "date": "2026-08-25",
+      "count": 370,
+      "seconds": 22190
+    },
+    {
+      "date": "2026-08-26",
+      "count": 403,
+      "seconds": 24190
+    },
+    {
+      "date": "2026-08-27",
+      "count": 383,
+      "seconds": 22970
+    },
+    {
+      "date": "2026-08-28",
+      "count": 192,
+      "seconds": 11490
+    },
+    {
+      "date": "2026-08-29",
+      "count": 6,
+      "seconds": 334
+    },
+    {
+      "date": "2026-08-30",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-08-31",
+      "count": 315,
+      "seconds": 18894
+    },
+    {
+      "date": "2026-09-01",
+      "count": 368,
+      "seconds": 22103
+    },
+    {
+      "date": "2026-09-02",
+      "count": 332,
+      "seconds": 19898
+    },
+    {
+      "date": "2026-09-03",
+      "count": 426,
+      "seconds": 25557
+    },
+    {
+      "date": "2026-09-04",
+      "count": 319,
+      "seconds": 19118
+    },
+    {
+      "date": "2026-09-05",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-09-06",
+      "count": 183,
+      "seconds": 11002
+    },
+    {
+      "date": "2026-09-07",
+      "count": 171,
+      "seconds": 10271
+    },
+    {
+      "date": "2026-09-08",
+      "count": 233,
+      "seconds": 13988
+    },
+    {
+      "date": "2026-09-09",
+      "count": 258,
+      "seconds": 15475
+    },
+    {
+      "date": "2026-09-10",
+      "count": 348,
+      "seconds": 20873
+    },
+    {
+      "date": "2026-09-11",
+      "count": 302,
+      "seconds": 18127
+    },
+    {
+      "date": "2026-09-12",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-09-13",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-09-14",
+      "count": 390,
+      "seconds": 23429
+    },
+    {
+      "date": "2026-09-15",
+      "count": 183,
+      "seconds": 10977
+    },
+    {
+      "date": "2026-09-16",
+      "count": 366,
+      "seconds": 21931
+    },
+    {
+      "date": "2026-09-17",
+      "count": 407,
+      "seconds": 24446
+    },
+    {
+      "date": "2026-09-18",
+      "count": 309,
+      "seconds": 18566
+    },
+    {
+      "date": "2026-09-19",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-09-20",
+      "count": 519,
+      "seconds": 31163
+    },
+    {
+      "date": "2026-09-21",
+      "count": 446,
+      "seconds": 26765
+    },
+    {
+      "date": "2026-09-22",
+      "count": 402,
+      "seconds": 24094
+    },
+    {
+      "date": "2026-09-23",
+      "count": 335,
+      "seconds": 20116
+    },
+    {
+      "date": "2026-09-24",
+      "count": 252,
+      "seconds": 15131
+    },
+    {
+      "date": "2026-09-25",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-09-26",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-09-27",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-09-28",
+      "count": 391,
+      "seconds": 23483
+    },
+    {
+      "date": "2026-09-29",
+      "count": 436,
+      "seconds": 26188
+    },
+    {
+      "date": "2026-09-30",
+      "count": 229,
+      "seconds": 13732
+    },
+    {
+      "date": "2026-10-01",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-10-02",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-10-03",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-10-04",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-10-05",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-10-06",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-10-07",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-10-08",
+      "count": 60,
+      "seconds": 3596
+    },
+    {
+      "date": "2026-10-09",
+      "count": 162,
+      "seconds": 9700
+    },
+    {
+      "date": "2026-10-10",
+      "count": 95,
+      "seconds": 5710
+    },
+    {
+      "date": "2026-10-11",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-10-12",
+      "count": 58,
+      "seconds": 3494
+    },
+    {
+      "date": "2026-10-13",
+      "count": 160,
+      "seconds": 9577
+    },
+    {
+      "date": "2026-10-14",
+      "count": 147,
+      "seconds": 8834
+    },
+    {
+      "date": "2026-10-15",
+      "count": 257,
+      "seconds": 15406
+    },
+    {
+      "date": "2026-10-16",
+      "count": 218,
+      "seconds": 13094
+    },
+    {
+      "date": "2026-10-17",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-10-18",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-10-19",
+      "count": 298,
+      "seconds": 17874
+    },
+    {
+      "date": "2026-10-20",
+      "count": 160,
+      "seconds": 9624
+    },
+    {
+      "date": "2026-10-21",
+      "count": 122,
+      "seconds": 7303
+    },
+    {
+      "date": "2026-10-22",
+      "count": 22,
+      "seconds": 1302
+    },
+    {
+      "date": "2026-10-23",
+      "count": 71,
+      "seconds": 4239
+    },
+    {
+      "date": "2026-10-24",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-10-25",
+      "count": 41,
+      "seconds": 2465
+    },
+    {
+      "date": "2026-10-26",
+      "count": 90,
+      "seconds": 5387
+    },
+    {
+      "date": "2026-10-27",
+      "count": 46,
+      "seconds": 2739
+    },
+    {
+      "date": "2026-10-28",
+      "count": 54,
+      "seconds": 3223
+    },
+    {
+      "date": "2026-10-29",
+      "count": 68,
+      "seconds": 4096
+    },
+    {
+      "date": "2026-10-30",
+      "count": 377,
+      "seconds": 22608
+    },
+    {
+      "date": "2026-10-31",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-11-01",
+      "count": 306,
+      "seconds": 18363
+    },
+    {
+      "date": "2026-11-02",
+      "count": 420,
+      "seconds": 25193
+    },
+    {
+      "date": "2026-11-03",
+      "count": 399,
+      "seconds": 23935
+    },
+    {
+      "date": "2026-11-04",
+      "count": 352,
+      "seconds": 21101
+    },
+    {
+      "date": "2026-11-05",
+      "count": 453,
+      "seconds": 27205
+    },
+    {
+      "date": "2026-11-06",
+      "count": 431,
+      "seconds": 25832
+    },
+    {
+      "date": "2026-11-07",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-11-08",
+      "count": 64,
+      "seconds": 3841
+    },
+    {
+      "date": "2026-11-09",
+      "count": 667,
+      "seconds": 40039
+    },
+    {
+      "date": "2026-11-10",
+      "count": 450,
+      "seconds": 27005
+    },
+    {
+      "date": "2026-11-11",
+      "count": 535,
+      "seconds": 32085
+    },
+    {
+      "date": "2026-11-12",
+      "count": 660,
+      "seconds": 39628
+    },
+    {
+      "date": "2026-11-13",
+      "count": 549,
+      "seconds": 32926
+    },
+    {
+      "date": "2026-11-14",
+      "count": 160,
+      "seconds": 9614
+    },
+    {
+      "date": "2026-11-15",
+      "count": 454,
+      "seconds": 27236
+    },
+    {
+      "date": "2026-11-16",
+      "count": 402,
+      "seconds": 24104
+    },
+    {
+      "date": "2026-11-17",
+      "count": 223,
+      "seconds": 13376
+    },
+    {
+      "date": "2026-11-18",
+      "count": 488,
+      "seconds": 29304
+    },
+    {
+      "date": "2026-11-19",
+      "count": 632,
+      "seconds": 37921
+    },
+    {
+      "date": "2026-11-20",
+      "count": 471,
+      "seconds": 28270
+    },
+    {
+      "date": "2026-11-21",
+      "count": 173,
+      "seconds": 10358
+    },
+    {
+      "date": "2026-11-22",
+      "count": 30,
+      "seconds": 1778
+    },
+    {
+      "date": "2026-11-23",
+      "count": 605,
+      "seconds": 36327
+    },
+    {
+      "date": "2026-11-24",
+      "count": 453,
+      "seconds": 27188
+    },
+    {
+      "date": "2026-11-25",
+      "count": 259,
+      "seconds": 15526
+    },
+    {
+      "date": "2026-11-26",
+      "count": 417,
+      "seconds": 25017
+    },
+    {
+      "date": "2026-11-27",
+      "count": 391,
+      "seconds": 23473
+    },
+    {
+      "date": "2026-11-28",
+      "count": 289,
+      "seconds": 17350
+    },
+    {
+      "date": "2026-11-29",
+      "count": 300,
+      "seconds": 18003
+    },
+    {
+      "date": "2026-11-30",
+      "count": 301,
+      "seconds": 18038
+    },
+    {
+      "date": "2026-12-01",
+      "count": 188,
+      "seconds": 11279
+    },
+    {
+      "date": "2026-12-02",
+      "count": 1,
+      "seconds": 84
+    },
+    {
+      "date": "2026-12-03",
+      "count": 388,
+      "seconds": 23286
+    },
+    {
+      "date": "2026-12-04",
+      "count": 302,
+      "seconds": 18091
+    },
+    {
+      "date": "2026-12-05",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-12-06",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-12-07",
+      "count": 329,
+      "seconds": 19731
+    },
+    {
+      "date": "2026-12-08",
+      "count": 395,
+      "seconds": 23726
+    },
+    {
+      "date": "2026-12-09",
+      "count": 307,
+      "seconds": 18413
+    },
+    {
+      "date": "2026-12-10",
+      "count": 235,
+      "seconds": 14101
+    },
+    {
+      "date": "2026-12-11",
+      "count": 312,
+      "seconds": 18726
+    },
+    {
+      "date": "2026-12-12",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-12-13",
+      "count": 118,
+      "seconds": 7096
+    },
+    {
+      "date": "2026-12-14",
+      "count": 434,
+      "seconds": 26037
+    },
+    {
+      "date": "2026-12-15",
+      "count": 220,
+      "seconds": 13197
+    },
+    {
+      "date": "2026-12-16",
+      "count": 478,
+      "seconds": 28650
+    },
+    {
+      "date": "2026-12-17",
+      "count": 527,
+      "seconds": 31619
+    },
+    {
+      "date": "2026-12-18",
+      "count": 481,
+      "seconds": 28857
+    },
+    {
+      "date": "2026-12-19",
+      "count": 24,
+      "seconds": 1431
+    },
+    {
+      "date": "2026-12-20",
+      "count": 148,
+      "seconds": 8892
+    },
+    {
+      "date": "2026-12-21",
+      "count": 289,
+      "seconds": 17314
+    },
+    {
+      "date": "2026-12-22",
+      "count": 415,
+      "seconds": 24928
+    },
+    {
+      "date": "2026-12-23",
+      "count": 482,
+      "seconds": 28901
+    },
+    {
+      "date": "2026-12-24",
+      "count": 603,
+      "seconds": 36162
+    },
+    {
+      "date": "2026-12-25",
+      "count": 526,
+      "seconds": 31553
+    },
+    {
+      "date": "2026-12-26",
+      "count": 21,
+      "seconds": 1279
+    },
+    {
+      "date": "2026-12-27",
+      "count": 0,
+      "seconds": 0
+    },
+    {
+      "date": "2026-12-28",
+      "count": 495,
+      "seconds": 29687
+    },
+    {
+      "date": "2026-12-29",
+      "count": 508,
+      "seconds": 30466
+    },
+    {
+      "date": "2026-12-30",
+      "count": 425,
+      "seconds": 25475
+    },
+    {
+      "date": "2026-12-31",
+      "count": 97,
+      "seconds": 5838
+    }
+  ]
+}
