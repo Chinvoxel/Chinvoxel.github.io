@@ -1,22 +1,28 @@
 {
-  "name": "myBlog2",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "name": "chinvoxel-blog",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Chinvoxel 的前端工程与 AI 实战知识花园",
+  "packageManager": "pnpm@10.28.0",
   "scripts": {
-    "docs:build": "vuepress build docs",
-    "docs:clean-dev": "vuepress dev docs --clean-cache",
-    "docs:dev": "vuepress dev docs"
+    "sync": "node scripts/sync-notes.mjs",
+    "sync:wakatime": "node scripts/sync-wakatime.mjs",
+    "check:security": "node scripts/security-check.mjs",
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "pnpm run check:security && vitepress build docs",
+    "docs:preview": "vitepress preview docs"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "devDependencies": {
-    "@vuepress/client": "2.0.0-beta.51",
-    "@vuepress/plugin-search": "2.0.0-beta.51",
-    "vue": "^3.2.27",
-    "vuepress": "2.0.0-beta.51",
-    "vuepress-plugin-copyright2": "2.0.0-beta.97",
-    "vuepress-theme-hope": "2.0.0-beta.97"
+    "vitepress": "^1.6.3"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  },
+  "dependencies": {
+    "tippy.js": "^6.3.7",
+    "vue3-calendar-heatmap": "^2.0.5"
   }
 }

@@ -1,4 +1,8 @@
-node_modules
-node_modules
-docs/.vuepress/.cache
-docs/.vuepress/.temp
+node_modules/
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+.env
+.env.local
+.env.*.local
+.DS_Store
+Thumbs.db

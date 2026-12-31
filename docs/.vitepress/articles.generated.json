@@ -1,0 +1,244 @@
+{
+  "generatedAt": "2026-12-31T06:54:53.819Z",
+  "totalArticles": 19,
+  "featured": [
+    {
+      "title": "前端转 Agent 开发学习路线",
+      "link": "/ai/agent-roadmap",
+      "sectionId": "ai",
+      "sectionTitle": "AI 与 Agent 工程",
+      "summary": "前端工程师向 AI Agent 工程开发转型的核心能力地图、分阶段补齐周期…",
+      "readMinutes": 3
+    },
+    {
+      "title": "SaleSmartly 风格后台管理端设计提示词",
+      "link": "/prompts/ui/salesmartly-admin",
+      "sectionId": "prompts",
+      "sectionTitle": "提示词工程体系",
+      "summary": "适用场景：从零设计或重构现代 B2B SaaS 工作台（三层悬浮呼吸壳 +…",
+      "readMinutes": 4
+    },
+    {
+      "title": "网页 UI/UX 设计术语全景",
+      "link": "/prompts/ui/ui-ux-glossary",
+      "sectionId": "prompts",
+      "sectionTitle": "提示词工程体系",
+      "summary": "覆盖滚动视差、微交互动效、布局空间美学、视觉风格流派、信息架构、感知性能与…",
+      "readMinutes": 9
+    },
+    {
+      "title": "使用 Chrome Override 拦截修改线上接口数据",
+      "link": "/dev/chrome-override",
+      "sectionId": "dev",
+      "sectionTitle": "研发与排障",
+      "summary": "前端紧急线上排障指南：无需搭建本地环境，利用 Chrome DevTools…",
+      "readMinutes": 2
+    },
+    {
+      "title": "出海小游戏品类与美术风格调研",
+      "link": "/indie/minigame-research",
+      "sectionId": "indie",
+      "sectionTitle": "独立开发与方法论",
+      "summary": "纯 IAA 个人独立小游戏品类选型、广告留存模型、技术栈与高辨识度美术风格库",
+      "readMinutes": 3
+    }
+  ],
+  "sections": [
+    {
+      "id": "dev",
+      "index": "01",
+      "icon": "terminal",
+      "title": "研发与排障",
+      "link": "/dev/",
+      "description": "现代前端编码规范、日常终端与正则速查、线上故障定位实操与 Python 笔记。",
+      "columns": 1,
+      "articles": [
+        {
+          "title": "编码规范与术语",
+          "link": "/dev/coding-standards",
+          "sectionId": "dev",
+          "sectionTitle": "研发与排障",
+          "summary": "长期遵守的前端工程编码规范、模块化拆分原则与关键 UI 术语速查（非一次性提…",
+          "readMinutes": 3
+        },
+        {
+          "title": "常用命令与速查",
+          "link": "/dev/common-commands",
+          "sectionId": "dev",
+          "sectionTitle": "研发与排障",
+          "summary": "日常查阅用的终端命令、正则片段与常用工具速查，非提示词。",
+          "readMinutes": 2
+        },
+        {
+          "title": "使用 Chrome Override 拦截修改线上接口数据",
+          "link": "/dev/chrome-override",
+          "sectionId": "dev",
+          "sectionTitle": "研发与排障",
+          "summary": "前端紧急线上排障指南：无需搭建本地环境，利用 Chrome DevTools…",
+          "readMinutes": 2
+        },
+        {
+          "title": "Python 速查",
+          "link": "/dev/python-cheatsheet",
+          "sectionId": "dev",
+          "sectionTitle": "研发与排障",
+          "summary": "Python 日常语法速查：异常抛出与 f-string 格式化。",
+          "readMinutes": 2
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "index": "02",
+      "icon": "workflow",
+      "title": "AI 与 Agent 工程",
+      "link": "/ai/",
+      "description": "从前端工程迈向 AI Agent 开发的技能手册、框架对比与大模型原生调用实践。",
+      "columns": 1,
+      "articles": [
+        {
+          "title": "Impeccable UI 设计技能指南",
+          "link": "/ai/impeccable-skill",
+          "sectionId": "ai",
+          "sectionTitle": "AI 与 Agent 工程",
+          "summary": "AI 辅助 UI/UX 设计技能包 Impeccable 官方入门教程 速查…",
+          "readMinutes": 2
+        },
+        {
+          "title": "前端转 Agent 开发学习路线",
+          "link": "/ai/agent-roadmap",
+          "sectionId": "ai",
+          "sectionTitle": "AI 与 Agent 工程",
+          "summary": "前端工程师向 AI Agent 工程开发转型的核心能力地图、分阶段补齐周期…",
+          "readMinutes": 3
+        },
+        {
+          "title": "Agent 框架与参考资料",
+          "link": "/ai/agent-frameworks",
+          "sectionId": "ai",
+          "sectionTitle": "AI 与 Agent 工程",
+          "summary": "主流 AI Agent 框架调研、Python 后端选型考量、参考布局网站与…",
+          "readMinutes": 2
+        },
+        {
+          "title": "大模型 HTTP API 调用示例（Python）",
+          "link": "/ai/llm-http-api",
+          "sectionId": "ai",
+          "sectionTitle": "AI 与 Agent 工程",
+          "summary": "通过标准 HTTP POST 请求调用兼容 OpenAI 格式的大模型接口…",
+          "readMinutes": 2
+        }
+      ]
+    },
+    {
+      "id": "prompts",
+      "index": "03",
+      "icon": "braces",
+      "title": "提示词工程体系",
+      "link": "/prompts/",
+      "description": "跨项目沉淀的研发全流程口令、UI/UX 审查去噪、项目接手与浏览器回归模板。",
+      "columns": 2,
+      "articles": [
+        {
+          "title": "frontend-workflow 调用模板",
+          "link": "/prompts/workflow/frontend-workflow",
+          "sectionId": "prompts",
+          "sectionTitle": "提示词工程体系",
+          "summary": "frontend-workflow 全套 13 个子技能的标准化快捷调用模板…",
+          "readMinutes": 4
+        },
+        {
+          "title": "高频短指令与审查汇编",
+          "link": "/prompts/workflow/quick-commands",
+          "sectionId": "prompts",
+          "sectionTitle": "提示词工程体系",
+          "summary": "日常高频复用的工程短指令、/swarm 多智能体对抗审查、极限性能优化重构与…",
+          "readMinutes": 5
+        },
+        {
+          "title": "研发专业术语速查",
+          "link": "/prompts/workflow/glossary",
+          "sectionId": "prompts",
+          "sectionTitle": "提示词工程体系",
+          "summary": "研发全流程提示词通用专业术语对照与高风险绝对化短句替代指南",
+          "readMinutes": 4
+        },
+        {
+          "title": "SaleSmartly 风格后台管理端设计提示词",
+          "link": "/prompts/ui/salesmartly-admin",
+          "sectionId": "prompts",
+          "sectionTitle": "提示词工程体系",
+          "summary": "适用场景：从零设计或重构现代 B2B SaaS 工作台（三层悬浮呼吸壳 +…",
+          "readMinutes": 4
+        },
+        {
+          "title": "UI 专项排查与去噪提示词",
+          "link": "/prompts/ui/ui-audit-denoise",
+          "sectionId": "prompts",
+          "sectionTitle": "提示词工程体系",
+          "summary": "补充 frontend-workflow ui-review 的专项细粒度模…",
+          "readMinutes": 3
+        },
+        {
+          "title": "UI 优化关键词库",
+          "link": "/prompts/ui/ui-keywords",
+          "sectionId": "prompts",
+          "sectionTitle": "提示词工程体系",
+          "summary": "可直接复制追加进 AI 提示词的 UI 排错关键词与组合句，优先覆盖「视觉对…",
+          "readMinutes": 4
+        },
+        {
+          "title": "网页 UI/UX 设计术语全景",
+          "link": "/prompts/ui/ui-ux-glossary",
+          "sectionId": "prompts",
+          "sectionTitle": "提示词工程体系",
+          "summary": "覆盖滚动视差、微交互动效、布局空间美学、视觉风格流派、信息架构、感知性能与…",
+          "readMinutes": 9
+        },
+        {
+          "title": "项目接手分析提示词",
+          "link": "/prompts/engineering/project-onboarding",
+          "sectionId": "prompts",
+          "sectionTitle": "提示词工程体系",
+          "summary": "接手陌生项目时使用，引导 AI 按 8 大固定维度输出带源码路径依据的全局架…",
+          "readMinutes": 2
+        },
+        {
+          "title": "浏览器回归与排查提示词",
+          "link": "/prompts/engineering/browser-regression",
+          "sectionId": "prompts",
+          "sectionTitle": "提示词工程体系",
+          "summary": "适用场景：借助浏览器自动化工具执行表单回归、接口失败审计、性能 LCP…",
+          "readMinutes": 2
+        },
+        {
+          "title": "提示词结构化优化模板",
+          "link": "/prompts/engineering/prompt-optimizer",
+          "sectionId": "prompts",
+          "sectionTitle": "提示词工程体系",
+          "summary": "将口语化、模糊的需求改写为模型无关、结构清晰、带可验收指标与防幻觉门禁的工业…",
+          "readMinutes": 2
+        }
+      ]
+    },
+    {
+      "id": "indie",
+      "index": "04",
+      "icon": "compass",
+      "title": "独立开发与方法论",
+      "link": "/indie/",
+      "description": "个人独立产品的市场切入、纯广告变现模型与高辨识度视觉风格沉淀。",
+      "columns": 1,
+      "articles": [
+        {
+          "title": "出海小游戏品类与美术风格调研",
+          "link": "/indie/minigame-research",
+          "sectionId": "indie",
+          "sectionTitle": "独立开发与方法论",
+          "summary": "纯 IAA 个人独立小游戏品类选型、广告留存模型、技术栈与高辨识度美术风格库",
+          "readMinutes": 3
+        }
+      ]
+    }
+  ]
+}
