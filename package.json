@@ -19,7 +19,11 @@
   "pnpm": {
     "onlyBuiltDependencies": [
       "esbuild"
-    ]
+    ],
+    "overrides": {
+      "vite": "^6.4.6",
+      "esbuild": "^0.25.0"
+    }
   },
   "dependencies": {
     "tippy.js": "^6.3.7",
