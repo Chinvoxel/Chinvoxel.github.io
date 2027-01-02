@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2027-01-01T02:31:05.361Z",
+  "generatedAt": "2027-01-02T02:29:00.704Z",
   "source": "wakatime-share",
   "rangeLabel": "最近 365 天",
   "totalSeconds": 4811481,
-  "todaySeconds": 5838,
+  "todaySeconds": 0,
   "streakDays": 4,
   "languages": [
     {
       "name": "Vue",
-      "percent": 32.3
+      "percent": 32.1
     },
     {
       "name": "TypeScript",
-      "percent": 25.2
+      "percent": 25.3
     },
     {
       "name": "Markdown",
-      "percent": 8.6
+      "percent": 8.5
     },
     {
       "name": "Python",
@@ -24,11 +24,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2026-01-01",
-      "count": 0,
-      "seconds": 0
-    },
     {
       "date": "2026-01-02",
       "count": 0,
@@ -1848,6 +1843,11 @@
       "date": "2026-12-31",
       "count": 97,
       "seconds": 5838
+    },
+    {
+      "date": "2027-01-01",
+      "count": 0,
+      "seconds": 0
     }
   ]
 }
